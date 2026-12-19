@@ -9,6 +9,26 @@
 
 面向任意 AI Agent 与开发者的**开源 UI 组件中枢、实时沙箱预览工作台（OCULI Studio）、无状态 MCP 服务与双平面防泄露 UI 合成平台**。
 
+![OCULI Studio 开屏交互画廊](./docs/images/hero-opening.png)
+
+> 完整目录收录 **85 个开源组件库 / 20,749 条资产**（画廊过滤字体/Hook/支持模块后展示 **13,719 项**）；[v0.1.0 Release 宽松许可离线包](https://github.com/lozehq/uiux-agent/releases/tag/v0.1.0)提供 **77 个库 / 17,946 条目**。
+
+---
+
+## 界面预览
+
+| 瀑布流无限滚动 · 瑞士瓷白 | 双栏速览（Split View）· 深色 |
+| :---: | :---: |
+| ![瀑布流无限滚动与吸顶筛选栏](./docs/images/gallery-porcelain.png) | ![双栏速览模式](./docs/images/gallery-split-dark.png) |
+| **18 大语义分类与 85 库总览（Atlas）** | **3D 弧形画廊** |
+| ![全部分类与开源组件库总览](./docs/images/category-atlas.png) | ![3D 弧形画廊](./docs/images/gallery-arc3d.png) |
+
+### 组件检视器（实时预览 / 完整源码 / 改码沙盒 / `← →` 连续浏览）
+
+![OCULI 组件检视器弹窗](./docs/images/inspector-modal.png)
+
+---
+
 本仓库完整开源以下两大子系统（MIT 协议）：
 
 1. **OCULI Studio (`@uiux-agent/studio`)**：可自托管的多框架（React / Vue / HTML+CSS）可视化组件画廊、隔离实时编译预览器、开放目录与完整取码 API（`/api/v1/*`）、无状态 Streamable HTTP MCP 服务端（`/mcp`），以及免 Cookie 第一方流量统计后台（`/admin/analytics`）。
@@ -40,6 +60,10 @@
 - **零源码客户端 SDK（`@uiux-agent/sdk`）** 与自描述 OpenAPI（`/openapi.json`、`/v1/bootstrap`）。
 
 ---
+
+## 架构总览
+
+![UIUX-Agent 四层双平面架构图](./docs/final-product-architecture-v4.png)
 
 ## Monorepo 结构
 

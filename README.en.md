@@ -9,6 +9,26 @@
 
 An open-source **UI component hub, sandboxed live preview workbench (OCULI Studio), stateless MCP server, and dual-plane anti-leak UI synthesis platform** built for AI agents and frontend engineers.
 
+![OCULI Studio Opening Showcase Wall](./docs/images/hero-opening.png)
+
+> The full local catalog indexes **85 open-source registries / 20,749 entries** (**13,719** renderable gallery items after filtering helpers/hooks/fonts). The [v0.1.0 permissive Release archive](https://github.com/lozehq/uiux-agent/releases/tag/v0.1.0) ships **77 libraries / 17,946 entries**.
+
+---
+
+## Screenshots
+
+| Infinite Masonry · Swiss Porcelain | Split View · Dark Mode |
+| :---: | :---: |
+| ![Infinite Masonry Gallery with Sticky Rail](./docs/images/gallery-porcelain.png) | ![Split View Continuous Browser](./docs/images/gallery-split-dark.png) |
+| **18 Semantic Categories & 85 Libraries Atlas** | **3D Concave Arc Gallery** |
+| ![Category and Library Atlas](./docs/images/category-atlas.png) | ![3D Concave Arc Gallery](./docs/images/gallery-arc3d.png) |
+
+### Component Inspector (Live Preview / Source / Sandbox / `← →` Stepping)
+
+![OCULI Component Inspector Modal](./docs/images/inspector-modal.png)
+
+---
+
 This MIT-licensed monorepo ships two complementary systems:
 
 1. **OCULI Studio (`@uiux-agent/studio`)**: Self-hostable multi-framework (React / Vue / HTML+CSS) component gallery, isolated live preview compiler, open catalog & complete source code API (`/api/v1/*`), stateless Streamable HTTP MCP endpoint (`/mcp`), and cookie-free first-party analytics (`/admin/analytics`).
@@ -40,6 +60,10 @@ This MIT-licensed monorepo ships two complementary systems:
 - **Zero-source Client SDK (`@uiux-agent/sdk`)** & self-describing OpenAPI (`/openapi.json`, `/v1/bootstrap`).
 
 ---
+
+## Architecture Overview
+
+![UIUX-Agent 4-Layer Dual-Plane Architecture](./docs/final-product-architecture-v4.png)
 
 ## Monorepo Layout
 
