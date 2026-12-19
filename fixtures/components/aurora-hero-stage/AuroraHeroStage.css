@@ -1,0 +1,23 @@
+.aurora-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 96px 24px;
+  background: var(--surface-canvas);
+  color: var(--text-primary);
+}
+.aurora-mesh {
+  position: absolute;
+  inset: -20%;
+  background: radial-gradient(circle at 25% 20%, var(--accent-primary), transparent 45%),
+              radial-gradient(circle at 75% 30%, var(--accent-cyan), transparent 40%);
+  filter: blur(72px);
+  opacity: 0.35;
+  animation: auroraDrift 14s ease-in-out infinite alternate;
+}
+@keyframes auroraDrift {
+  from { transform: translate3d(-2%, -1%, 0) scale(1); }
+  to { transform: translate3d(3%, 2%, 0) scale(1.06); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aurora-mesh { animation: none; }
+}

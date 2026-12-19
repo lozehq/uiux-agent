@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1260" viewBox="0 0 1800 1260" role="img" aria-labelledby="title desc">
+  <title id="title">UIUX Agent 最终产品架构设计图</title>
+  <desc id="desc">从高质量组件资产、设计系统与设计技能出发，通过 AI 意图理解、体验规划、资产匹配、融合扩展、现代代码生成和工程质量门禁，交付可预览、可导出、可持续迭代的界面。</desc>
+  <defs>
+    <linearGradient id="headerGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B5CE2"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="aiGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#F8F7FF"/>
+    </linearGradient>
+    <linearGradient id="qualityGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ECFDF5"/>
+      <stop offset="1" stop-color="#F0FDFA"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#243B6B" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#68718C"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6D63D9"/>
+    </marker>
+    <style>
+      text { font-family: Inter, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+      .section-title { font-size: 21px; font-weight: 700; fill: #17203A; }
+      .section-subtitle { font-size: 13px; font-weight: 500; fill: #737B93; letter-spacing: .5px; }
+      .card-title { font-size: 19px; font-weight: 700; fill: #1C2540; }
+      .card-copy { font-size: 14px; font-weight: 400; fill: #626C85; }
+      .small-label { font-size: 12px; font-weight: 700; letter-spacing: 1px; }
+      .flow-arrow { stroke: #68718C; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .supply-arrow { stroke: #6D63D9; stroke-width: 2; fill: none; stroke-dasharray: 5 5; marker-end: url(#arrowPurple); }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1260" fill="#F5F7FC"/>
+  <circle cx="1740" cy="35" r="190" fill="#EEEAFF" opacity=".65"/>
+  <circle cx="40" cy="1190" r="170" fill="#E6F7F5" opacity=".65"/>
+
+  <!-- Header -->
+  <rect x="64" y="35" width="256" height="27" rx="13.5" fill="#E9E9FF"/>
+  <text x="80" y="54" class="small-label" fill="#6259C7">FINAL PRODUCT ARCHITECTURE</text>
+  <text x="64" y="101" font-size="36" font-weight="800" fill="#141C33">UIUX Agent · 生成式界面产品架构</text>
+  <text x="64" y="130" font-size="16" fill="#68718A">高质量资产驱动，AI 完成匹配、融合、复用与扩展，工程门禁保证最终交付质量</text>
+  <rect x="1284" y="47" width="452" height="70" rx="18" fill="url(#headerGradient)" filter="url(#shadow)"/>
+  <text x="1510" y="76" text-anchor="middle" font-size="14" fill="#DCDEFF">核心生成策略</text>
+  <text x="1510" y="101" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">先复用，再组合，最后按需创造</text>
+
+  <!-- User intent -->
+  <rect x="64" y="158" width="1672" height="82" rx="20" fill="#FFFFFF" stroke="#E2E6F0" filter="url(#shadow)"/>
+  <circle cx="111" cy="199" r="24" fill="#EEF0FF"/>
+  <circle cx="111" cy="191" r="7" fill="#6B62D4"/>
+  <path d="M96 214 C98 202, 124 202, 126 214" fill="#6B62D4"/>
+  <text x="151" y="190" font-size="13" font-weight="700" fill="#7169D6">用户意图与约束</text>
+  <text x="151" y="216" font-size="19" font-weight="600" fill="#25304C">“帮我生成一个好看、流畅、细节完善，并且可以直接落地的前端界面”</text>
+  <g font-size="13" font-weight="600" fill="#556078">
+    <rect x="1265" y="183" width="86" height="32" rx="16" fill="#F2F4F9"/><text x="1308" y="204" text-anchor="middle">品牌风格</text>
+    <rect x="1363" y="183" width="86" height="32" rx="16" fill="#F2F4F9"/><text x="1406" y="204" text-anchor="middle">参考页面</text>
+    <rect x="1461" y="183" width="86" height="32" rx="16" fill="#F2F4F9"/><text x="1504" y="204" text-anchor="middle">目标技术栈</text>
+    <rect x="1559" y="183" width="98" height="32" rx="16" fill="#F2F4F9"/><text x="1608" y="204" text-anchor="middle">性能与平台</text>
+  </g>
+  <path d="M900 240 L900 263" class="flow-arrow"/>
+
+  <!-- AI orchestration -->
+  <rect x="64" y="274" width="1672" height="262" rx="24" fill="url(#aiGradient)" stroke="#DCDFF3"/>
+  <text x="92" y="310" class="section-title">AI 设计编排中枢</text>
+  <text x="308" y="310" class="section-subtitle">ORCHESTRATE · RETRIEVE · COMPOSE · EXTEND</text>
+  <rect x="1458" y="289" width="246" height="30" rx="15" fill="#E5E4FA"/>
+  <text x="1581" y="309" text-anchor="middle" font-size="12" font-weight="700" fill="#655CC6">模型推理 + 设计技能 + 工具调用</text>
+
+  <!-- Flow card 1 -->
+  <rect x="92" y="337" width="238" height="145" rx="18" fill="#FFFFFF" stroke="#DFE3F0" filter="url(#shadow)"/>
+  <text x="112" y="363" class="small-label" fill="#7A72D8">01 · UNDERSTAND</text>
+  <text x="112" y="395" class="card-title">理解意图</text>
+  <text x="112" y="424" class="card-copy">场景、用户、内容与品牌</text>
+  <text x="112" y="448" class="card-copy">识别显式需求与隐含约束</text>
+  <path d="M330 409 L352 409" class="flow-arrow"/>
+
+  <!-- Flow card 2 -->
+  <rect x="359" y="337" width="238" height="145" rx="18" fill="#FFFFFF" stroke="#DFE3F0" filter="url(#shadow)"/>
+  <text x="379" y="363" class="small-label" fill="#7A72D8">02 · PLAN</text>
+  <text x="379" y="395" class="card-title">规划体验</text>
+  <text x="379" y="424" class="card-copy">信息架构、布局与视觉方向</text>
+  <text x="379" y="448" class="card-copy">先形成 UX / UI 实施方案</text>
+  <path d="M597 409 L619 409" class="flow-arrow"/>
+
+  <!-- Flow card 3 -->
+  <rect x="626" y="337" width="238" height="145" rx="18" fill="#FFFFFF" stroke="#D7D4F5" filter="url(#shadow)"/>
+  <text x="646" y="363" class="small-label" fill="#6259CB">03 · MATCH</text>
+  <text x="646" y="395" class="card-title">匹配最佳资产</text>
+  <text x="646" y="424" class="card-copy">语义检索、规则过滤、质量排序</text>
+  <text x="646" y="448" class="card-copy">选择组件、风格、技能与模式</text>
+  <path d="M864 409 L886 409" class="flow-arrow"/>
+
+  <!-- Flow card 4 -->
+  <rect x="893" y="337" width="238" height="145" rx="18" fill="#FFFFFF" stroke="#D7D4F5" filter="url(#shadow)"/>
+  <text x="913" y="363" class="small-label" fill="#6259CB">04 · COMPOSE</text>
+  <text x="913" y="395" class="card-title">融合 · 复用 · 扩展</text>
+  <text x="913" y="424" class="card-copy">组合布局、统一 Token 与状态</text>
+  <text x="913" y="448" class="card-copy">保留成熟交互，按需扩展变体</text>
+  <path d="M1131 409 L1153 409" class="flow-arrow"/>
+
+  <!-- Flow card 5 -->
+  <rect x="1160" y="337" width="238" height="145" rx="18" fill="#FFFFFF" stroke="#DFE3F0" filter="url(#shadow)"/>
+  <text x="1180" y="363" class="small-label" fill="#397C83">05 · ENGINEER</text>
+  <text x="1180" y="395" class="card-title">生成现代代码</text>
+  <text x="1180" y="424" class="card-copy">持续更新的框架最佳实践基线</text>
+  <text x="1180" y="448" class="card-copy">类型化、模块化、性能友好</text>
+  <path d="M1398 409 L1420 409" class="flow-arrow"/>
+
+  <!-- Flow card 6 -->
+  <rect x="1427" y="337" width="238" height="145" rx="18" fill="#202A46" filter="url(#shadow)"/>
+  <text x="1447" y="363" class="small-label" fill="#B9BDFE">06 · DELIVER</text>
+  <text x="1447" y="395" font-size="19" font-weight="700" fill="#FFFFFF">预览与交付</text>
+  <text x="1447" y="424" font-size="14" fill="#C8CEE0">真实运行预览与产品级代码</text>
+  <text x="1447" y="448" font-size="14" fill="#C8CEE0">支持继续对话调整和迭代</text>
+
+  <!-- Asset layer -->
+  <rect x="64" y="566" width="1100" height="306" rx="24" fill="#FFFFFF" stroke="#E0E4EF" filter="url(#shadow)"/>
+  <text x="92" y="602" class="section-title">设计与资产供给层</text>
+  <text x="310" y="602" class="section-subtitle">持续运营的高质量资产，而不是一次性模板集合</text>
+
+  <rect x="92" y="626" width="243" height="128" rx="16" fill="#F7F8FC" stroke="#E4E7F0"/>
+  <circle cx="118" cy="651" r="10" fill="#6D63D9"/>
+  <text x="139" y="658" class="card-title" font-size="17">高质量组件资产</text>
+  <text x="112" y="688" class="card-copy">组件、区块、完整页面模式</text>
+  <text x="112" y="712" class="card-copy">Props、状态、交互与依赖闭包</text>
+  <text x="112" y="736" class="card-copy">质量分、来源、版本与适用场景</text>
+
+  <rect x="359" y="626" width="243" height="128" rx="16" fill="#F7F8FC" stroke="#E4E7F0"/>
+  <circle cx="385" cy="651" r="10" fill="#3D9A94"/>
+  <text x="406" y="658" class="card-title" font-size="17">设计系统资产</text>
+  <text x="379" y="688" class="card-copy">色彩、字体、间距、圆角、阴影</text>
+  <text x="379" y="712" class="card-copy">主题、Design Tokens 与动效曲线</text>
+  <text x="379" y="736" class="card-copy">保证跨组件融合后的视觉一致性</text>
+
+  <rect x="626" y="626" width="243" height="128" rx="16" fill="#F7F8FC" stroke="#E4E7F0"/>
+  <circle cx="652" cy="651" r="10" fill="#D18445"/>
+  <text x="673" y="658" class="card-title" font-size="17">设计技能与经验</text>
+  <text x="646" y="688" class="card-copy">布局策略、风格规则、交互范式</text>
+  <text x="646" y="712" class="card-copy">行业页面模式与视觉细节规范</text>
+  <text x="646" y="736" class="card-copy">把“好看”转化为可执行设计约束</text>
+
+  <rect x="893" y="626" width="243" height="128" rx="16" fill="#F7F8FC" stroke="#E4E7F0"/>
+  <circle cx="919" cy="651" r="10" fill="#4F84C4"/>
+  <text x="940" y="658" class="card-title" font-size="17">资产加工与索引</text>
+  <text x="913" y="688" class="card-copy">AST 解析、语义标注、能力契约</text>
+  <text x="913" y="712" class="card-copy">中英混合检索与质量排序索引</text>
+  <text x="913" y="736" class="card-copy">性能标签、许可证与兼容性元数据</text>
+
+  <rect x="92" y="778" width="501" height="62" rx="14" fill="#EEF0FF"/>
+  <text x="112" y="803" font-size="13" font-weight="700" fill="#6259C7">PLANE A · 公共能力契约</text>
+  <text x="112" y="826" font-size="14" fill="#606A84">只向用户侧暴露语义、Props、标签和质量信息</text>
+  <rect x="613" y="778" width="523" height="62" rx="14" fill="#F3EDFF"/>
+  <text x="633" y="803" font-size="13" font-weight="700" fill="#7A4FC7">PLANE B · 云端私密资产</text>
+  <text x="633" y="826" font-size="14" fill="#6C6380">源码、依赖与扩展指南仅在受控合成环境使用</text>
+
+  <path d="M477 566 L477 550 L745 550 L745 543" class="supply-arrow"/>
+  <path d="M862 566 L862 550 L1012 550 L1012 543" class="supply-arrow"/>
+
+  <!-- Delivery and feedback -->
+  <rect x="1194" y="566" width="542" height="306" rx="24" fill="#FFFFFF" stroke="#E0E4EF" filter="url(#shadow)"/>
+  <text x="1222" y="602" class="section-title">交付与持续反馈</text>
+  <text x="1433" y="602" class="section-subtitle">DELIVER · LEARN</text>
+
+  <rect x="1222" y="626" width="486" height="56" rx="14" fill="#F5F7FC"/>
+  <rect x="1238" y="640" width="86" height="27" rx="13.5" fill="#E6E7FA"/>
+  <text x="1281" y="658" text-anchor="middle" font-size="12" font-weight="700" fill="#655CC6">即时预览</text>
+  <text x="1342" y="658" font-size="14" fill="#59647D">真实运行、响应式检查、继续对话修改</text>
+
+  <rect x="1222" y="696" width="486" height="56" rx="14" fill="#F5F7FC"/>
+  <rect x="1238" y="710" width="86" height="27" rx="13.5" fill="#E4F4F1"/>
+  <text x="1281" y="728" text-anchor="middle" font-size="12" font-weight="700" fill="#337F78">产品级代码</text>
+  <text x="1342" y="728" font-size="14" fill="#59647D">组件、样式、依赖与集成说明</text>
+
+  <rect x="1222" y="766" width="486" height="74" rx="14" fill="#FFF7ED"/>
+  <rect x="1238" y="783" width="86" height="27" rx="13.5" fill="#FCE9D5"/>
+  <text x="1281" y="802" text-anchor="middle" font-size="12" font-weight="700" fill="#AD682F">反馈闭环</text>
+  <text x="1342" y="797" font-size="14" fill="#59647D">用户评价、生成成功率、浏览器测量</text>
+  <text x="1342" y="820" font-size="14" fill="#59647D">反哺资产质量分、检索排序与设计技能</text>
+  <path d="M1194 803 L1178 803 L1178 719 L1171 719" class="supply-arrow"/>
+
+  <!-- Quality gates -->
+  <rect x="64" y="902" width="1672" height="238" rx="24" fill="url(#qualityGradient)" stroke="#D5ECE5"/>
+  <text x="92" y="938" class="section-title">工程质量门禁</text>
+  <text x="264" y="938" class="section-subtitle">不是“生成即完成”，而是“验证通过才交付”</text>
+  <rect x="1390" y="918" width="314" height="30" rx="15" fill="#DDF4EC"/>
+  <text x="1557" y="938" text-anchor="middle" font-size="12" font-weight="700" fill="#347E70">失败自动修复，并重新执行验证</text>
+
+  <rect x="92" y="968" width="304" height="113" rx="16" fill="#FFFFFF" stroke="#DCEAE6"/>
+  <text x="112" y="998" class="card-title" font-size="17">01 编译与代码质量</text>
+  <text x="112" y="1027" class="card-copy">类型、构建、规范与依赖检查</text>
+  <text x="112" y="1052" class="card-copy">组件边界清晰，避免重复与腐化</text>
+
+  <rect x="420" y="968" width="304" height="113" rx="16" fill="#FFFFFF" stroke="#DCEAE6"/>
+  <text x="440" y="998" class="card-title" font-size="17">02 视觉与响应式</text>
+  <text x="440" y="1027" class="card-copy">Token 一致性、多视口与视觉回归</text>
+  <text x="440" y="1052" class="card-copy">校准间距、层级、对齐和细节</text>
+
+  <rect x="748" y="968" width="304" height="113" rx="16" fill="#FFFFFF" stroke="#DCEAE6"/>
+  <text x="768" y="998" class="card-title" font-size="17">03 交互与无障碍</text>
+  <text x="768" y="1027" class="card-copy">真实浏览器操作、键盘与焦点</text>
+  <text x="768" y="1052" class="card-copy">支持 Reduced Motion 与语义结构</text>
+
+  <rect x="1076" y="968" width="304" height="113" rx="16" fill="#FFFFFF" stroke="#DCEAE6"/>
+  <text x="1096" y="998" class="card-title" font-size="17">04 性能预算</text>
+  <text x="1096" y="1027" class="card-copy">加载、渲染、长任务与交互响应</text>
+  <text x="1096" y="1052" class="card-copy">按需加载、减少重渲染、优化动效</text>
+
+  <rect x="1404" y="968" width="304" height="113" rx="16" fill="#FFFFFF" stroke="#DCEAE6"/>
+  <text x="1424" y="998" class="card-title" font-size="17">05 安全与许可</text>
+  <text x="1424" y="1027" class="card-copy">预览隔离、源码边界与依赖安全</text>
+  <text x="1424" y="1052" class="card-copy">验证上游来源、许可证与归属信息</text>
+
+  <text x="900" y="1116" text-anchor="middle" font-size="14" font-weight="600" fill="#47766F">质量门禁同时作用于生成代码与资产库，失败结果不会直接进入用户交付</text>
+
+  <!-- Footer principles -->
+  <text x="64" y="1183" font-size="13" font-weight="700" fill="#727B92" letter-spacing="1">PRODUCT PRINCIPLES</text>
+  <g font-size="14" font-weight="650" fill="#3E4964">
+    <rect x="64" y="1200" width="224" height="38" rx="19" fill="#FFFFFF" stroke="#E0E4EF"/><text x="176" y="1225" text-anchor="middle">先复用，再生成</text>
+    <rect x="304" y="1200" width="260" height="38" rx="19" fill="#FFFFFF" stroke="#E0E4EF"/><text x="434" y="1225" text-anchor="middle">先设计，再写代码</text>
+    <rect x="580" y="1200" width="292" height="38" rx="19" fill="#FFFFFF" stroke="#E0E4EF"/><text x="726" y="1225" text-anchor="middle">能力契约与源码隔离</text>
+    <rect x="888" y="1200" width="282" height="38" rx="19" fill="#FFFFFF" stroke="#E0E4EF"/><text x="1029" y="1225" text-anchor="middle">测量驱动性能优化</text>
+    <rect x="1186" y="1200" width="322" height="38" rx="19" fill="#FFFFFF" stroke="#E0E4EF"/><text x="1347" y="1225" text-anchor="middle">真实浏览器验证后交付</text>
+    <rect x="1524" y="1200" width="212" height="38" rx="19" fill="#202A46"/><text x="1630" y="1225" text-anchor="middle" fill="#FFFFFF">反馈让资产进化</text>
+  </g>
+</svg>

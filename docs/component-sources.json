@@ -1,0 +1,2094 @@
+{
+  "generatedAt": "2026-11-22",
+  "sourceFile": "favorites_2026_11_23.html (folder: 前端设计)",
+  "summary": {
+    "totalBookmarks": 138,
+    "uniqueSources": 98,
+    "categoriesCount": 9,
+    "byPriority": {
+      "P0": 29,
+      "P1": 32,
+      "P2": 13,
+      "reference": 21,
+      "cleanup": 3
+    }
+  },
+  "categories": [
+    {
+      "id": "core-design-systems",
+      "title": "一、通用设计系统与基础 React / Tailwind / shadcn 组件库",
+      "subtitle": "适合作为 UIUX-Agent 的底座原语、表单导航与完整应用级页面区块（Blocks）",
+      "defaultNamespace": "core-primitives",
+      "sourceCount": 19,
+      "bookmarkCount": 27,
+      "sources": [
+        {
+          "id": "ui-shadcn-com",
+          "name": "shadcn/ui",
+          "category": "core-design-systems",
+          "priority": "P0",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "shadcn",
+            "radix"
+          ],
+          "note": "事实标准源码级 React + Tailwind 组件底座，最适合作为基础原语层",
+          "bookmarks": [
+            {
+              "title": "Components - shadcn/ui",
+              "url": "https://ui.shadcn.com/docs/components"
+            }
+          ]
+        },
+        {
+          "id": "coss-com",
+          "name": "coss UI",
+          "category": "core-design-systems",
+          "priority": "P0",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "base-ui"
+          ],
+          "note": "基于 Base UI 构建的新一代现代高质感组件库",
+          "bookmarks": [
+            {
+              "title": "一个基于基础UI构建的全新现代UI组件库——coss UI",
+              "url": "https://coss.com/ui"
+            }
+          ]
+        },
+        {
+          "id": "untitledui-com",
+          "name": "Untitled UI",
+          "category": "core-design-systems",
+          "priority": "P0",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "figma"
+          ],
+          "note": "高精致度商业风页面模板（Login Pages）与文件类型图标",
+          "bookmarks": [
+            {
+              "title": "Log in pages | Untitled UI",
+              "url": "https://www.untitledui.com/react/components/log-in-pages"
+            },
+            {
+              "title": "Figma文件类型图标 |无题用户界面",
+              "url": "https://www.untitledui.com/components/file-icons"
+            }
+          ]
+        },
+        {
+          "id": "heroui-com",
+          "name": "HeroUI",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind"
+          ],
+          "note": "视觉精致的现代 React 组件体系（Popover、Link 等）",
+          "bookmarks": [
+            {
+              "title": "Popover | HeroUI",
+              "url": "https://heroui.com/en/docs/react/components/popover"
+            },
+            {
+              "title": "Link | HeroUI",
+              "url": "https://heroui.com/en/docs/react/components/link"
+            }
+          ]
+        },
+        {
+          "id": "hextaui-com",
+          "name": "HextaUI",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "shadcn"
+          ],
+          "note": "面向 shadcn/ui 生态的高品质组件与区块",
+          "bookmarks": [
+            {
+              "title": "HextaUI — 用于 shadcn/ui 的 React 组件和块",
+              "url": "https://hextaui.com/"
+            }
+          ]
+        },
+        {
+          "id": "shadcnblocks-com",
+          "name": "Shadcnblocks",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "shadcn"
+          ],
+          "note": "大规模 shadcn/ui 页面 Blocks 与交互组件（如 Autocomplete）",
+          "bookmarks": [
+            {
+              "title": "Shadcn 自动补全组件 - Shadcnblocks.com",
+              "url": "https://www.shadcnblocks.com/components/autocomplete"
+            }
+          ]
+        },
+        {
+          "id": "design-intentui-com",
+          "name": "Intent UI Design",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind"
+          ],
+          "note": "完整应用级 App Shell 与后台布局区块",
+          "bookmarks": [
+            {
+              "title": "App shell Blocks / Intent UI Design",
+              "url": "https://design.intentui.com/blocks/applications/app-shell"
+            }
+          ]
+        },
+        {
+          "id": "obsidianui-dev",
+          "name": "ObsidianUI",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind"
+          ],
+          "note": "暗黑精致风 Landing Page 模板与 Analytics Dashboard",
+          "bookmarks": [
+            {
+              "title": "Landing Page Templates | ObsidianUI",
+              "url": "https://www.obsidianui.dev/templates"
+            },
+            {
+              "title": "React 组件 |黑曜石界面",
+              "url": "https://www.obsidianui.dev/docs/analytics-dashboard"
+            }
+          ]
+        },
+        {
+          "id": "kokonutui-com",
+          "name": "KokonutUI",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "shadcn"
+          ],
+          "note": "免费开源 React + Tailwind 现代组件集",
+          "bookmarks": [
+            {
+              "title": "KokonutUI - Free Open Source UI Components for React and Tailwind CSS",
+              "url": "https://kokonutui.com/"
+            }
+          ]
+        },
+        {
+          "id": "great-ui-com",
+          "name": "Great UI",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "a11y"
+          ],
+          "note": "注重无障碍（Accessible）的 React + Tailwind 交互组件",
+          "bookmarks": [
+            {
+              "title": "Great UI - Accessible React & Tailwind Components",
+              "url": "https://www.great-ui.com/"
+            },
+            {
+              "title": "Animated Link Component",
+              "url": "https://www.great-ui.com/components/animated-link"
+            }
+          ]
+        },
+        {
+          "id": "sonaui-com",
+          "name": "Sona UI",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "motion"
+          ],
+          "note": "现代 React 动效组件库",
+          "bookmarks": [
+            {
+              "title": "Sona UI - Modern React Component Library",
+              "url": "https://www.sonaui.com/"
+            },
+            {
+              "title": "Animated React Components | Sona UI",
+              "url": "https://www.sonaui.com/components"
+            }
+          ]
+        },
+        {
+          "id": "ui-spectrumhq-in",
+          "name": "Spectrum UI",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "dataviz"
+          ],
+          "note": "React 组件集，含 Animated SVG Chart 动态数据可视化",
+          "bookmarks": [
+            {
+              "title": "Animated SVG Chart — React Data Component | Spectrum UI",
+              "url": "https://ui.spectrumhq.in/docs/animatedchart"
+            },
+            {
+              "title": "Components | Spectrum UI",
+              "url": "https://ui.spectrumhq.in/docs"
+            }
+          ]
+        },
+        {
+          "id": "mygo-lobehub-com",
+          "name": "Lobe MyGo",
+          "category": "core-design-systems",
+          "priority": "P1",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "go",
+            "lobehub"
+          ],
+          "note": "LobeHub 的 Go 原生 UI 组件（CopyButton、Select）",
+          "bookmarks": [
+            {
+              "title": "CopyButton - Lobe MyGo",
+              "url": "https://mygo.lobehub.com/components/copy-button"
+            },
+            {
+              "title": "Select - Lobe MyGo",
+              "url": "https://mygo.lobehub.com/components/select"
+            }
+          ]
+        },
+        {
+          "id": "sakaniui-com",
+          "name": "SakaniUI",
+          "category": "core-design-systems",
+          "priority": "P2",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "design-system"
+          ],
+          "note": "React Design System（Button、Textarea 等基础件）",
+          "bookmarks": [
+            {
+              "title": "Textarea · SakaniUI React Design System",
+              "url": "https://www.sakaniui.com/docs/components/textarea"
+            },
+            {
+              "title": "Button · SakaniUI React Design System",
+              "url": "https://www.sakaniui.com/docs/components/button"
+            }
+          ]
+        },
+        {
+          "id": "merakiui-com",
+          "name": "Meraki UI",
+          "category": "core-design-systems",
+          "priority": "P2",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "tailwind",
+            "html"
+          ],
+          "note": "免费 Tailwind CSS 常用页面组件",
+          "bookmarks": [
+            {
+              "title": "Meraki UI Components | Free Tailwind CSS Components",
+              "url": "https://merakiui.com/components"
+            }
+          ]
+        },
+        {
+          "id": "ingotui-com",
+          "name": "Ingot UI",
+          "category": "core-design-systems",
+          "priority": "P2",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "tailwind"
+          ],
+          "note": "轻量现代组件集合",
+          "bookmarks": [
+            {
+              "title": "Components | Ingot UI",
+              "url": "http://ingotui.com/components"
+            }
+          ]
+        },
+        {
+          "id": "astryx-atmeta-com",
+          "name": "Astryx",
+          "category": "core-design-systems",
+          "priority": "P2",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "design-system"
+          ],
+          "note": "设计系统组件文档参考",
+          "bookmarks": [
+            {
+              "title": "Icon · Astryx",
+              "url": "https://astryx.atmeta.com/components/Icon"
+            }
+          ]
+        },
+        {
+          "id": "appica-dev",
+          "name": "Appica UI",
+          "category": "core-design-systems",
+          "priority": "P2",
+          "suggestedNamespace": "core-primitives",
+          "stackTags": [
+            "react",
+            "motion"
+          ],
+          "note": "React UI 组件与动效文档",
+          "bookmarks": [
+            {
+              "title": "Animation — Appica UI",
+              "url": "https://appica.dev/ui/docs/react/animation"
+            }
+          ]
+        },
+        {
+          "id": "panelui-dev",
+          "name": "PanelUI",
+          "category": "core-design-systems",
+          "priority": "P2",
+          "suggestedNamespace": "mobile-rn",
+          "stackTags": [
+            "react-native",
+            "expo"
+          ],
+          "note": "面向 Expo / React Native 的原生感移动端 UI 组件库",
+          "bookmarks": [
+            {
+              "title": "PanelUI — Expo 的 React 原生 UI 组件",
+              "url": "https://panelui.dev/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motion-micro-interactions",
+      "title": "二、高质感动效与微交互 React 组件库",
+      "subtitle": "消除“AI 廉价模板味”的核心弹药库，适合二次加工为云端私密金库的“千变万化”差异化母组件",
+      "defaultNamespace": "motion-blocks",
+      "sourceCount": 17,
+      "bookmarkCount": 26,
+      "sources": [
+        {
+          "id": "reactbits-dev",
+          "name": "React Bits / Pro",
+          "category": "motion-micro-interactions",
+          "priority": "P0",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "motion",
+            "3d"
+          ],
+          "note": "高人气动效与微交互弹药库（文字动效、Micro、App UI、Center Stage、Pro 3D Letter Swap）",
+          "bookmarks": [
+            {
+              "title": "React Bits - Gradient Text",
+              "url": "https://reactbits.dev/text-animations/gradient-text"
+            },
+            {
+              "title": "3D Letter Swap | React Bits Pro",
+              "url": "https://pro.reactbits.dev/docs/components/3d-letter-swap"
+            },
+            {
+              "title": "React Bits - Micro",
+              "url": "https://reactbits.dev/c/micro"
+            },
+            {
+              "title": "React Bits Pro - React App UI, Dashboards & AI Interfaces",
+              "url": "https://reactbits.dev/pro/app-ui"
+            },
+            {
+              "title": "Center Stage | Free Creative Tool by React Bits",
+              "url": "https://reactbits.dev/tools/center-stage"
+            }
+          ]
+        },
+        {
+          "id": "magicui-design",
+          "name": "Magic UI",
+          "category": "motion-micro-interactions",
+          "priority": "P0",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "shadcn",
+            "motion"
+          ],
+          "note": "标志性光影与落地页高转化动效组件（如 Backlight）",
+          "bookmarks": [
+            {
+              "title": "Backlight | React Components & Templates",
+              "url": "https://magicui.design/docs/components/backlight"
+            }
+          ]
+        },
+        {
+          "id": "ui-aceternity-com",
+          "name": "Aceternity UI",
+          "category": "motion-micro-interactions",
+          "priority": "P0",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "motion"
+          ],
+          "note": "经典炫酷视觉与交互动效 React 组件（如 Encrypted Text）",
+          "bookmarks": [
+            {
+              "title": "Encrypted Text | Aceternity UI Components",
+              "url": "https://ui.aceternity.com/components/encrypted-text"
+            }
+          ]
+        },
+        {
+          "id": "uiarc-dev",
+          "name": "Arc UI",
+          "category": "motion-micro-interactions",
+          "priority": "P0",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "shadcn",
+            "motion",
+            "mcp"
+          ],
+          "note": "自带 MCP Server 与 llms.txt 的免费 shadcn 动效组件（Dot Grid、Button、Range Histogram Slider）",
+          "bookmarks": [
+            {
+              "title": "MCP server and llms.txt for AI coding tools | Arc UI",
+              "url": "https://uiarc.dev/components/dot-grid"
+            },
+            {
+              "title": "Animated button for React and shadcn (free) | Arc UI",
+              "url": "https://uiarc.dev/components/button"
+            },
+            {
+              "title": "Animated button for React and shadcn (free) | Arc UI",
+              "url": "https://uiarc.dev/components/range-histogram-slider"
+            }
+          ]
+        },
+        {
+          "id": "beui-dev",
+          "name": "beUI",
+          "category": "motion-micro-interactions",
+          "priority": "P0",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "nextjs",
+            "react-native",
+            "motion",
+            "ai-ui"
+          ],
+          "note": "跨 Web/RN 动效组件库，兼有 Cylinder Carousel 与 AI Tool Approval",
+          "bookmarks": [
+            {
+              "title": "Cylinder Carousel · React motion component · beUI",
+              "url": "https://beui.dev/components/motion/cylinder-carousel"
+            },
+            {
+              "title": "AI Tool Approval · React Component · beUI",
+              "url": "https://beui.dev/components/agents/tool-approval"
+            },
+            {
+              "title": "React、Next.js 和 React Native 的动画组件 ·beUI",
+              "url": "https://beui.dev/"
+            }
+          ]
+        },
+        {
+          "id": "rareui-com",
+          "name": "Rare UI",
+          "category": "motion-micro-interactions",
+          "priority": "P0",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "motion"
+          ],
+          "note": "稀缺感强、辨识度高的精选动效 React 组件",
+          "bookmarks": [
+            {
+              "title": "Components | Rare UI",
+              "url": "https://www.rareui.com/components"
+            },
+            {
+              "title": "Rare UI — 罕见的动画 React 组件",
+              "url": "https://www.rareui.com/"
+            }
+          ]
+        },
+        {
+          "id": "animate-ui-com",
+          "name": "Animate UI",
+          "category": "motion-micro-interactions",
+          "priority": "P0",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "shadcn",
+            "motion"
+          ],
+          "note": "React 动画原语组件库，适合标准化复用扩展",
+          "bookmarks": [
+            {
+              "title": "Animate UI - React 的动画原语",
+              "url": "https://animate-ui.com/"
+            }
+          ]
+        },
+        {
+          "id": "crucibleui-com",
+          "name": "Crucible UI",
+          "category": "motion-micro-interactions",
+          "priority": "P1",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "motion"
+          ],
+          "note": "高质感动画 React 组件集",
+          "bookmarks": [
+            {
+              "title": "Crucible — Animated React Components",
+              "url": "https://crucibleui.com/"
+            }
+          ]
+        },
+        {
+          "id": "ui-watermelon-sh",
+          "name": "Watermelon UI",
+          "category": "motion-micro-interactions",
+          "priority": "P1",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "motion"
+          ],
+          "note": "基于 Motion 的精致动效卡片与交互组件",
+          "bookmarks": [
+            {
+              "title": "Animated React Card Components (Motion) | Watermelon UI",
+              "url": "https://ui.watermelon.sh/animated-components/category/cards"
+            }
+          ]
+        },
+        {
+          "id": "prestigeui-com",
+          "name": "Prestige UI",
+          "category": "motion-micro-interactions",
+          "priority": "P1",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "tailwind",
+            "motion"
+          ],
+          "note": "高精致度 React + Tailwind 动效按钮与微组件",
+          "bookmarks": [
+            {
+              "title": "8 Animated Buttons for React & Tailwind · Prestige UI",
+              "url": "https://prestigeui.com/components/buttons"
+            }
+          ]
+        },
+        {
+          "id": "uselayouts-com",
+          "name": "useLayouts",
+          "category": "motion-micro-interactions",
+          "priority": "P1",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "motion",
+            "layout"
+          ],
+          "note": "专注布局过渡与状态切换动画的 React 组件库",
+          "bookmarks": [
+            {
+              "title": "Browse animated React components - useLayouts",
+              "url": "https://uselayouts.com/browse"
+            }
+          ]
+        },
+        {
+          "id": "bencho-dev",
+          "name": "Bencho",
+          "category": "motion-micro-interactions",
+          "priority": "P1",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "interactive"
+          ],
+          "note": "可直接复用的高交互 UI Blocks",
+          "bookmarks": [
+            {
+              "title": "Bencho - UI interactive blocks",
+              "url": "https://bencho.dev/"
+            }
+          ]
+        },
+        {
+          "id": "amicro-vercel-app",
+          "name": "Amicro",
+          "category": "motion-micro-interactions",
+          "priority": "P1",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "micro-interaction",
+            "dataviz"
+          ],
+          "note": "Premium 微转场交互组件与极简 Mono Charts",
+          "bookmarks": [
+            {
+              "title": "Amicro — Premium React 微转移与交互组件",
+              "url": "https://amicro.vercel.app/mono-charts"
+            }
+          ]
+        },
+        {
+          "id": "rewampui-com",
+          "name": "RewampUI",
+          "category": "motion-micro-interactions",
+          "priority": "P1",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "canvas",
+            "motion"
+          ],
+          "note": "视觉展示型组件仪表盘（如 Particle Dot Orb 粒子球）",
+          "bookmarks": [
+            {
+              "title": "RewampUI — Component Showcase Dashboard",
+              "url": "https://www.rewampui.com/components/particle-dot-orb"
+            }
+          ]
+        },
+        {
+          "id": "pinui-xyz",
+          "name": "Pin UI",
+          "category": "motion-micro-interactions",
+          "priority": "P2",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "motion"
+          ],
+          "note": "Swap Card 等趣味卡片交互微组件",
+          "bookmarks": [
+            {
+              "title": "Swap Card — Pin UI",
+              "url": "https://www.pinui.xyz/components/swap-card"
+            }
+          ]
+        },
+        {
+          "id": "23rd-dev",
+          "name": "23rd",
+          "category": "motion-micro-interactions",
+          "priority": "P2",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "react",
+            "creative"
+          ],
+          "note": "ASCII Logo 等极客创意风格组件",
+          "bookmarks": [
+            {
+              "title": "ASCII Logo · 23rd",
+              "url": "https://23rd.dev/docs/components/ascii-logo"
+            }
+          ]
+        },
+        {
+          "id": "uiverse-io",
+          "name": "Uiverse",
+          "category": "motion-micro-interactions",
+          "priority": "P2",
+          "suggestedNamespace": "motion-blocks",
+          "stackTags": [
+            "css",
+            "tailwind"
+          ],
+          "note": "海量社区开源 CSS & Tailwind 开关/微组件（452+ Toggle）",
+          "bookmarks": [
+            {
+              "title": "452 Toggle switches: CSS & Tailwind",
+              "url": "https://uiverse.io/switches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-native-agent-ui",
+      "title": "三、AI 原生 / Agent 专属 UI 组件库",
+      "subtitle": "覆盖对话输入、思考球指示器、工具调用轨迹、人工审批、Agent 状态与知识图谱等 AI 场景",
+      "defaultNamespace": "ai-native",
+      "sourceCount": 12,
+      "bookmarkCount": 20,
+      "sources": [
+        {
+          "id": "affectui-com",
+          "name": "affectUI",
+          "category": "ai-native-agent-ui",
+          "priority": "P0",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "shadcn",
+            "ai-ui",
+            "mcp"
+          ],
+          "note": "开源 AI Agent 专属组件套件（代理树、工具调用、跟踪、审批、Chat Composer），支持 shadcn & MCP",
+          "bookmarks": [
+            {
+              "title": "聊天作曲器 – React 组件 ·affectUI",
+              "url": "https://www.affectui.com/components/chat-composer"
+            },
+            {
+              "title": "flohoeller/affectui：用于AI代理的UI。React组件用于代理的功能——代理树、工具调用、跟踪、切换和审批——以及整个应用。每个人一个文件，用shadcn安装或通过MCP安装。免费且开源。",
+              "url": "https://github.com/flohoeller/affectui"
+            }
+          ]
+        },
+        {
+          "id": "tuffui-com",
+          "name": "TUFFUI",
+          "category": "ai-native-agent-ui",
+          "priority": "P0",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "ai-ui"
+          ],
+          "note": "专为 AI Agents 打造的 React 组件库（Agent Composer、Agent Status 等）",
+          "bookmarks": [
+            {
+              "title": "tuffui.com",
+              "url": "https://tuffui.com/"
+            },
+            {
+              "title": "Agent Composer — React component for AI agents — TUFFUI",
+              "url": "https://tuffui.com/components/agent-composer"
+            },
+            {
+              "title": "Agent Status — React component for AI agents — TUFFUI",
+              "url": "https://tuffui.com/components/agent-status"
+            }
+          ]
+        },
+        {
+          "id": "assistant-ui-com",
+          "name": "assistant-ui",
+          "category": "ai-native-agent-ui",
+          "priority": "P0",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "ai-ui",
+            "runtime"
+          ],
+          "note": "成熟生产级 AI 对话与多 Runtime UI 框架（含 Elements 与 ADK Hooks）",
+          "bookmarks": [
+            {
+              "title": "Hooks — assistant-ui",
+              "url": "https://www.assistant-ui.com/docs/runtimes/google-adk/hooks"
+            },
+            {
+              "title": "Elements · assistant-ui",
+              "url": "https://www.assistant-ui.com/elements"
+            }
+          ]
+        },
+        {
+          "id": "ant-design-x-antgroup-com",
+          "name": "Ant Design X",
+          "category": "ai-native-agent-ui",
+          "priority": "P0",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "ai-ui",
+            "rich-paradigm"
+          ],
+          "note": "蚂蚁开源 RICH 范式 AI 界面组件库（Actions、FileCard 等中文场景友好）",
+          "bookmarks": [
+            {
+              "title": "操作列表Actions - Ant Design X",
+              "url": "https://ant-design-x.antgroup.com/components/actions-cn"
+            },
+            {
+              "title": "文件卡片FileCard - Ant Design X",
+              "url": "https://ant-design-x.antgroup.com/components/file-card-cn"
+            }
+          ]
+        },
+        {
+          "id": "prompt-kit-com",
+          "name": "prompt-kit",
+          "category": "ai-native-agent-ui",
+          "priority": "P0",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "shadcn",
+            "ai-ui"
+          ],
+          "note": "轻量 shadcn 风格 AI 聊天与 Tool Call 展示原语",
+          "bookmarks": [
+            {
+              "title": "Tool - prompt-kit",
+              "url": "https://www.prompt-kit.com/docs/tool"
+            }
+          ]
+        },
+        {
+          "id": "beautifului-dev",
+          "name": "Beautiful UI",
+          "category": "ai-native-agent-ui",
+          "priority": "P0",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "ai-ui"
+          ],
+          "note": "专为 AI 原生界面精雕细琢的高级交互原语",
+          "bookmarks": [
+            {
+              "title": "美丽的界面——为AI原生界面精心设计的原语",
+              "url": "https://www.beautifului.dev/"
+            }
+          ]
+        },
+        {
+          "id": "libraries-dev",
+          "name": "Libraries.dev (AI FX Suite)",
+          "category": "ai-native-agent-ui",
+          "priority": "P0",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "shader",
+            "ai-ui"
+          ],
+          "note": "高质感 AI 交互特效套件：AI 思维球（Orbs）、生图加载器（Image FX）、液态金属（Metal）",
+          "bookmarks": [
+            {
+              "title": "Metal: metal-fx playground | Libraries.dev",
+              "url": "https://libraries.dev/metal"
+            },
+            {
+              "title": "Image FX: AI image generation loader for React | Libraries.dev",
+              "url": "https://libraries.dev/image"
+            },
+            {
+              "title": "思维球：React 的 AI 思维指示器 |Libraries.dev",
+              "url": "https://libraries.dev/orbs"
+            }
+          ]
+        },
+        {
+          "id": "aicss-dev",
+          "name": "AICSS",
+          "category": "ai-native-agent-ui",
+          "priority": "P1",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "css",
+            "ai-ui"
+          ],
+          "note": "面向 AI 代理界面的轻量 UI 组件集",
+          "bookmarks": [
+            {
+              "title": "AICSS ·AI代理的UI组件",
+              "url": "https://www.aicss.dev/"
+            },
+            {
+              "title": "AICSS ·AI代理的UI组件",
+              "url": "https://www.aicss.dev/#components"
+            }
+          ]
+        },
+        {
+          "id": "ui-halaska-com",
+          "name": "UI by Halaska",
+          "category": "ai-native-agent-ui",
+          "priority": "P1",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "ai-ui"
+          ],
+          "note": "AI 产品定制化高品味 UI Kit",
+          "bookmarks": [
+            {
+              "title": "UI by Halaska: a UI kit for AI products",
+              "url": "https://ui.halaska.com/"
+            }
+          ]
+        },
+        {
+          "id": "blocks-so",
+          "name": "blocks.so/ai",
+          "category": "ai-native-agent-ui",
+          "priority": "P1",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "shadcn",
+            "ai-ui"
+          ],
+          "note": "Shadcn AI 场景免费示例区块",
+          "bookmarks": [
+            {
+              "title": "Shadcn AI Components Components - 5 Free Examples | blocks.so",
+              "url": "https://blocks.so/ai"
+            }
+          ]
+        },
+        {
+          "id": "aicanvas-me",
+          "name": "AI Canvas",
+          "category": "ai-native-agent-ui",
+          "priority": "P1",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "react",
+            "ai-ui",
+            "canvas"
+          ],
+          "note": "AI Knowledge Map 等动态可视化 Widget 组件",
+          "bookmarks": [
+            {
+              "title": "AI Knowledge Map - Animated Widget React Component | AI Canvas",
+              "url": "https://aicanvas.me/components/ai-knowledge-map"
+            }
+          ]
+        },
+        {
+          "id": "adminlte-io",
+          "name": "AdminLTE · AI Chat 模板盘点",
+          "category": "ai-native-agent-ui",
+          "priority": "reference",
+          "suggestedNamespace": "ai-native",
+          "stackTags": [
+            "shadcn",
+            "ai-ui",
+            "article"
+          ],
+          "note": "2026 年 12 个最佳 shadcn/ui AI 聊天与 LLM 仪表盘模板汇总",
+          "bookmarks": [
+            {
+              "title": "2026年12个最佳shadcn/ui AI聊天，LLM仪表盘模板 - AdminLTE.IO",
+              "url": "https://adminlte.io/blog/shadcn-ui-ai-chat-templates/#assistant-ui"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motion-engines-shaders-3d",
+      "title": "四、动效引擎、Shader 着色器与 3D / 代码视觉特效",
+      "subtitle": "决定界面高级质感与差异化视觉上限的底层动效框架、物理弹簧与 Shader 特效库",
+      "defaultNamespace": "effects-shaders",
+      "sourceCount": 12,
+      "bookmarkCount": 16,
+      "sources": [
+        {
+          "id": "motion-dev",
+          "name": "Motion & Motion AI Kit",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P0",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "motion",
+            "react",
+            "css-spring",
+            "ai-kit"
+          ],
+          "note": "核心动效底层库 + 官方 Motion AI Kit（上下文、代理 MotionScore 与 CSS 弹簧）",
+          "bookmarks": [
+            {
+              "title": "前端设计",
+              "url": "https://motion.dev/"
+            },
+            {
+              "title": "Motion AI 套件：上下文、代理 MotionScore 和 CSS 弹簧",
+              "url": "https://motion.dev/ai-kit"
+            }
+          ]
+        },
+        {
+          "id": "transitions-dev",
+          "name": "Transitions.dev",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P0",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "motion",
+            "ai-agent",
+            "transitions"
+          ],
+          "note": "专为 AI Agents 设计的 UI 转场动画库",
+          "bookmarks": [
+            {
+              "title": "Transitions.dev: UI transitions for AI agents",
+              "url": "https://transitions.dev/"
+            }
+          ]
+        },
+        {
+          "id": "jakubantalik-com",
+          "name": "Jakub Antalik 特效四件套",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P0",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "react",
+            "shader",
+            "webgl",
+            "motion"
+          ],
+          "note": "液态黏性（Liquid Gooey）、边框光束（Beam）、液态金属着色器（Metal）、思维球（Orbs）",
+          "bookmarks": [
+            {
+              "title": "Liquid Gooey——React 的 liquid UI",
+              "url": "https://gooey.jakubantalik.com/"
+            },
+            {
+              "title": "边框光束——React 的动画边框光束组件",
+              "url": "https://beam.jakubantalik.com/"
+            },
+            {
+              "title": "液态金属——动画金属着色器效果",
+              "url": "https://metal.jakubantalik.com/"
+            },
+            {
+              "title": "思维球——动画思维球组件",
+              "url": "https://orbs.jakubantalik.com/"
+            }
+          ]
+        },
+        {
+          "id": "auto-animate-formkit-com",
+          "name": "AutoAnimate",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P1",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "js",
+            "react",
+            "vue",
+            "motion"
+          ],
+          "note": "一行代码为任意 DOM 增删排序自动注入平滑动效",
+          "bookmarks": [
+            {
+              "title": "AutoAnimate - Add motion to your apps with a single line of code",
+              "url": "https://auto-animate.formkit.com/#installation"
+            }
+          ]
+        },
+        {
+          "id": "kinetics-colorion-co",
+          "name": "Kinetics",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P1",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "css",
+            "react",
+            "spring"
+          ],
+          "note": "CSS 与 React Spring 物理动画参考范例",
+          "bookmarks": [
+            {
+              "title": "Kinetics — CSS 和 React Spring 动画示例",
+              "url": "https://kinetics.colorion.co/"
+            }
+          ]
+        },
+        {
+          "id": "open-design-ai",
+          "name": "OpenDesign Motion",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P1",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "open-source",
+            "motion",
+            "ai"
+          ],
+          "note": "开源动画设计/生成替代方案",
+          "bookmarks": [
+            {
+              "title": "The Open-Source Claude Motion Alternative | OpenDesign Motion",
+              "url": "https://open-design.ai/motion/"
+            }
+          ]
+        },
+        {
+          "id": "threeui-com",
+          "name": "ThreeUI",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P1",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "css",
+            "dataviz",
+            "gauge"
+          ],
+          "note": "CSS 性能仪表盘与视觉动效组件（Speedometer）",
+          "bookmarks": [
+            {
+              "title": "Speedometer CSS Effect — Performance Gauges | ThreeUI",
+              "url": "https://threeui.com/css/performance-gauges/speedometer"
+            }
+          ]
+        },
+        {
+          "id": "codedvisuals-com",
+          "name": "CodedVisuals",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P1",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "svg",
+            "code-art",
+            "react"
+          ],
+          "note": "纯代码生成的视觉插画与动态图形资产",
+          "bookmarks": [
+            {
+              "title": "Explore all coded visuals and illustrations - CodedVisuals",
+              "url": "https://codedvisuals.com/visuals"
+            }
+          ]
+        },
+        {
+          "id": "meshgradient-in",
+          "name": "MeshGradient",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P2",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "css",
+            "gradient",
+            "tool"
+          ],
+          "note": "弥散网格渐变在线定制与导出工具",
+          "bookmarks": [
+            {
+              "title": "Generate Mesh Gradients | Customize & Free Export PNG",
+              "url": "https://meshgradient.in/"
+            }
+          ]
+        },
+        {
+          "id": "spline-design",
+          "name": "Spline 3D",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P2",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "3d",
+            "webgl",
+            "tool"
+          ],
+          "note": "浏览器端实时协作交互式 3D 场景设计工具",
+          "bookmarks": [
+            {
+              "title": "Spline - 3D Design tool in the browser with real-time collaboration",
+              "url": "https://spline.design/3d-design"
+            }
+          ]
+        },
+        {
+          "id": "github-com-0reki-line-animation",
+          "name": "0reki/line-animation",
+          "category": "motion-engines-shaders-3d",
+          "priority": "P2",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "github",
+            "svg",
+            "motion"
+          ],
+          "note": "开源线条动效实验仓库",
+          "bookmarks": [
+            {
+              "title": "0reki/line-animation",
+              "url": "https://github.com/0reki/line-animation"
+            }
+          ]
+        },
+        {
+          "id": "metalforge-xyz",
+          "name": "MetalForge",
+          "category": "motion-engines-shaders-3d",
+          "priority": "reference",
+          "suggestedNamespace": "effects-shaders",
+          "stackTags": [
+            "swiftui",
+            "metal",
+            "shader"
+          ],
+          "note": "SwiftUI 金属着色器视觉效果参考",
+          "bookmarks": [
+            {
+              "title": "MetalForge — SwiftUI 的美丽金属着色器",
+              "url": "https://metalforge.xyz/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "registries-search-engines",
+      "title": "五、组件聚合搜索引擎与生态索引",
+      "subtitle": "用于横向比选、持续发现上游高质量开源 Registry 与组件块",
+      "defaultNamespace": "upstream-index",
+      "sourceCount": 5,
+      "bookmarkCount": 6,
+      "sources": [
+        {
+          "id": "21st-dev",
+          "name": "21st.dev",
+          "category": "registries-search-engines",
+          "priority": "P0",
+          "suggestedNamespace": "upstream-index",
+          "stackTags": [
+            "registry",
+            "react",
+            "shadcn"
+          ],
+          "note": "12,000+ 社区精选 React 组件、模板与主题 Registry，核心上游雷达",
+          "bookmarks": [
+            {
+              "title": "React Components, Templates & Themes — 12,000+ Crafted UI | 21st | 21st",
+              "url": "https://21st.dev/"
+            }
+          ]
+        },
+        {
+          "id": "shoogle-dev",
+          "name": "Shoogle",
+          "category": "registries-search-engines",
+          "priority": "P0",
+          "suggestedNamespace": "upstream-index",
+          "stackTags": [
+            "search-engine",
+            "shadcn",
+            "registry"
+          ],
+          "note": "跨仓库 shadcn/ui 组件与 Blocks 聚合搜索引擎",
+          "bookmarks": [
+            {
+              "title": "Fresh | Search shadcn blocks | shoogle.dev",
+              "url": "https://shoogle.dev/search?tab=registries&preview=https%3A%2F%2Fuiarc.dev"
+            },
+            {
+              "title": "Shoogle - shadcn UI Components & Blocks Search Engine",
+              "url": "https://shoogle.dev/"
+            }
+          ]
+        },
+        {
+          "id": "devl-dev",
+          "name": "devl",
+          "category": "registries-search-engines",
+          "priority": "P1",
+          "suggestedNamespace": "upstream-index",
+          "stackTags": [
+            "registry",
+            "react"
+          ],
+          "note": "社区共享组件聚合目录",
+          "bookmarks": [
+            {
+              "title": "devl — components, shared",
+              "url": "https://devl.dev/"
+            }
+          ]
+        },
+        {
+          "id": "component-gallery",
+          "name": "The Component Gallery",
+          "category": "registries-search-engines",
+          "priority": "P1",
+          "suggestedNamespace": "upstream-index",
+          "stackTags": [
+            "design-system",
+            "taxonomy"
+          ],
+          "note": "全球主流设计系统组件分类与命名规范对照库（极佳 Taxonomy 参考）",
+          "bookmarks": [
+            {
+              "title": "🌲 树视图 |组件画廊",
+              "url": "https://component.gallery/components/tree-view/"
+            }
+          ]
+        },
+        {
+          "id": "fable-5-2-uiux-serein-az-vercel-app",
+          "name": "Fable 5.2 UI/UX 资源导航",
+          "category": "registries-search-engines",
+          "priority": "P1",
+          "suggestedNamespace": "upstream-index",
+          "stackTags": [
+            "directory",
+            "uiux"
+          ],
+          "note": "汇总的 UI/UX 组件与设计工具资源合集页",
+          "bookmarks": [
+            {
+              "title": "关于Fable 5.2的所有UI/UX资源",
+              "url": "https://fable-5-2-uiux-serein-az.vercel.app/#components"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-design-tools-skills",
+      "title": "六、AI 前端设计工具、Agent Skills 与审美提示词工程",
+      "subtitle": "直接对标 UIUX-Agent 的审美注入（DESIGN.md）、视觉点选改码、Critic 审计与动效调校方法论",
+      "defaultNamespace": "agent-skills",
+      "sourceCount": 11,
+      "bookmarkCount": 12,
+      "sources": [
+        {
+          "id": "github-com-onlook-dev-onlook",
+          "name": "Onlook",
+          "category": "ai-design-tools-skills",
+          "priority": "P0",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "github",
+            "ai-editor",
+            "react"
+          ],
+          "note": "开源“设计师版 Cursor”，AI 视觉化直接构建和编辑 React 应用",
+          "bookmarks": [
+            {
+              "title": "onlook-dev/onlook：设计师的光标 • 开源的AI优先设计工具 • 用AI视觉化构建、设计和编辑你的React应用",
+              "url": "https://github.com/onlook-dev/onlook"
+            }
+          ]
+        },
+        {
+          "id": "tencil-dev",
+          "name": "Tencil",
+          "category": "ai-design-tools-skills",
+          "priority": "P0",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "ai-editor",
+            "coding-agent"
+          ],
+          "note": "在页面上点选任意 UI 元素，让 Coding Agent 直接修改源码",
+          "bookmarks": [
+            {
+              "title": "Tencil: point at your UI, your coding agent edits the code",
+              "url": "https://tencil.dev/"
+            }
+          ]
+        },
+        {
+          "id": "github-com-pbakaus-impeccable",
+          "name": "pbakaus/impeccable",
+          "category": "ai-design-tools-skills",
+          "priority": "P0",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "github",
+            "skill",
+            "audit"
+          ],
+          "note": "面向 Coding Agent 的审美引导语言、Critic 评审与上线前 UI 漏洞审计 Skill",
+          "bookmarks": [
+            {
+              "title": "pbakaus/impeccable：你为编码代理设计的语言。以更精致和大胆的态度引导，用批评和审计进行评测，在AI发布前发现漏洞。",
+              "url": "https://github.com/pbakaus/impeccable"
+            }
+          ]
+        },
+        {
+          "id": "aiforui-dev",
+          "name": "aiforui.dev Skills",
+          "category": "ai-design-tools-skills",
+          "priority": "P0",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "skill",
+            "motion",
+            "apple-design"
+          ],
+          "note": "专项 UI Agent Skills（Improve Animations、Apple Design）",
+          "bookmarks": [
+            {
+              "title": "Improve Animations",
+              "url": "https://aiforui.dev/skills/improve-animations"
+            },
+            {
+              "title": "Apple Design",
+              "url": "https://aiforui.dev/skills/apple-design"
+            }
+          ]
+        },
+        {
+          "id": "frontend-craft-pages-dev",
+          "name": "Frontend Craft",
+          "category": "ai-design-tools-skills",
+          "priority": "P0",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "skill",
+            "claude-code",
+            "codex"
+          ],
+          "note": "面向 Claude Code 与 Codex 的前端工艺设计技能套件",
+          "bookmarks": [
+            {
+              "title": "前端工艺：Claude Code 和 Codex 的前端设计技能",
+              "url": "https://frontend-craft.pages.dev/#run"
+            }
+          ]
+        },
+        {
+          "id": "marked-dev",
+          "name": "marked.dev",
+          "category": "ai-design-tools-skills",
+          "priority": "P0",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "design-md",
+            "taste",
+            "coding-agent"
+          ],
+          "note": "通过标准化设计品味规范（DESIGN.md）指导 Coding Agent 输出",
+          "bookmarks": [
+            {
+              "title": "marked.dev · Give your coding agent your design taste",
+              "url": "https://marked.dev/explore"
+            }
+          ]
+        },
+        {
+          "id": "github-com-boyang-hu-website-rebuild-skill",
+          "name": "website-rebuild-skill",
+          "category": "ai-design-tools-skills",
+          "priority": "P1",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "github",
+            "skill"
+          ],
+          "note": "网站复刻与重构自动化 Agent Skill",
+          "bookmarks": [
+            {
+              "title": "boyang-hu/website-rebuild-skill",
+              "url": "https://github.com/boyang-hu/website-rebuild-skill"
+            }
+          ]
+        },
+        {
+          "id": "wxad-design",
+          "name": "使用 AI 制作交互动画的建议",
+          "category": "ai-design-tools-skills",
+          "priority": "P1",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "article",
+            "motion",
+            "ai"
+          ],
+          "note": "AI 驱动交互动效设计的实用方法论与技巧",
+          "bookmarks": [
+            {
+              "title": "使用 AI 制作交互动画的建议",
+              "url": "https://wxad.design/abc/interactive-design-in-ai"
+            }
+          ]
+        },
+        {
+          "id": "github-com-enesozturk-dimensional-drawing",
+          "name": "dimensional-drawing",
+          "category": "ai-design-tools-skills",
+          "priority": "P2",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "github",
+            "spec",
+            "apple-style"
+          ],
+          "note": "生成苹果风格 UI 组件尺寸规范标注图",
+          "bookmarks": [
+            {
+              "title": "enesozturk/dimensional-drawing：创建苹果风格的UI组件尺寸图。",
+              "url": "https://github.com/enesozturk/dimensional-drawing"
+            }
+          ]
+        },
+        {
+          "id": "wegic-ai",
+          "name": "Wegic",
+          "category": "ai-design-tools-skills",
+          "priority": "reference",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "ai-builder",
+            "saas"
+          ],
+          "note": "对话式 AI 网站构建器竞品参考",
+          "bookmarks": [
+            {
+              "title": "Wegic：几分钟搭建专属网站 | AI 网站构建器",
+              "url": "https://wegic.ai/zh-cn"
+            }
+          ]
+        },
+        {
+          "id": "linux-do",
+          "name": "LINUX DO · Vibe Coding 美化方案",
+          "category": "ai-design-tools-skills",
+          "priority": "reference",
+          "suggestedNamespace": "agent-skills",
+          "stackTags": [
+            "community",
+            "vibe-coding"
+          ],
+          "note": "中文社区 Vibe Coding 前端美化方案经验汇总贴",
+          "bookmarks": [
+            {
+              "title": "Vibe Coding美化方案参考 - 资源荟萃 / 资源荟萃, Lv1 - LINUX DO",
+              "url": "https://linux.do/t/topic/3202326"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icons-3d-brand-assets",
+      "title": "七、图标、3D 视觉资产、UI Kit 与品牌设计规范",
+      "subtitle": "矢量图标体系、3D 视觉素材、商业 UI Kit 与品牌书参考",
+      "defaultNamespace": "assets-tokens",
+      "sourceCount": 4,
+      "bookmarkCount": 4,
+      "sources": [
+        {
+          "id": "lucide-dev",
+          "name": "Lucide Icons",
+          "category": "icons-3d-brand-assets",
+          "priority": "P0",
+          "suggestedNamespace": "assets-tokens",
+          "stackTags": [
+            "icons",
+            "svg",
+            "shadcn"
+          ],
+          "note": "shadcn/React 生态标准开源矢量图标体系",
+          "bookmarks": [
+            {
+              "title": "Lucide",
+              "url": "https://lucide.dev/"
+            }
+          ]
+        },
+        {
+          "id": "ui8-net",
+          "name": "UI8 UI Kits",
+          "category": "icons-3d-brand-assets",
+          "priority": "reference",
+          "suggestedNamespace": "assets-tokens",
+          "stackTags": [
+            "ui-kits",
+            "figma"
+          ],
+          "note": "高商业质感 UI Kits 设计市场参考",
+          "bookmarks": [
+            {
+              "title": "UI Kits | UI8",
+              "url": "https://ui8.net/category/ui-kits"
+            }
+          ]
+        },
+        {
+          "id": "iconscout-com",
+          "name": "IconScout 3D Icon Pack",
+          "category": "icons-3d-brand-assets",
+          "priority": "reference",
+          "suggestedNamespace": "assets-tokens",
+          "stackTags": [
+            "3d",
+            "icons"
+          ],
+          "note": "卡通人物 3D 图标素材包",
+          "bookmarks": [
+            {
+              "title": "Cartoon Character 3D Icon Pack - 20 Free Download People 3D Icons | IconScout",
+              "url": "https://iconscout.com/3d-icon-pack/cartoon-character-3d-icon-pack_124829"
+            }
+          ]
+        },
+        {
+          "id": "getquod-ai",
+          "name": "Quod 品牌书",
+          "category": "icons-3d-brand-assets",
+          "priority": "reference",
+          "suggestedNamespace": "assets-tokens",
+          "stackTags": [
+            "brand-book",
+            "tokens"
+          ],
+          "note": "高水准 AI 产品品牌书与视觉系统参考案例",
+          "bookmarks": [
+            {
+              "title": "Quod品牌书",
+              "url": "https://getquod.ai/brand#images"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design-inspiration-x-threads",
+      "title": "八、UI/UX 设计灵感画廊、杂志与 X/Twitter 干货收藏贴",
+      "subtitle": "持续积累视觉审美参考、真实产品界面截图与精选组件雷达贴",
+      "defaultNamespace": "inspiration",
+      "sourceCount": 12,
+      "bookmarkCount": 21,
+      "sources": [
+        {
+          "id": "interfaces-dev",
+          "name": "Interfaces.dev（设计工程杂志）",
+          "category": "design-inspiration-x-threads",
+          "priority": "P1",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "magazine",
+            "design-engineering"
+          ],
+          "note": "高质量 Design Engineering 深度文章与交互工艺杂志",
+          "bookmarks": [
+            {
+              "title": "界面 › 设计工程杂志",
+              "url": "https://interfaces.dev/"
+            }
+          ]
+        },
+        {
+          "id": "recent-design",
+          "name": "Recent.design",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "gallery",
+            "websites"
+          ],
+          "note": "持续更新的现代网站与界面设计灵感站",
+          "bookmarks": [
+            {
+              "title": "Web Design Inspiration — Recent",
+              "url": "https://recent.design/websites"
+            },
+            {
+              "title": "Recent — Design Inspiration",
+              "url": "https://recent.design/"
+            }
+          ]
+        },
+        {
+          "id": "refero-design",
+          "name": "Refero",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "gallery",
+            "uiux"
+          ],
+          "note": "真实产品 UI/UX 流程与界面参考库",
+          "bookmarks": [
+            {
+              "title": "Refero — UI/UX Design Inspiration for Your Next Project",
+              "url": "https://refero.design/"
+            }
+          ]
+        },
+        {
+          "id": "mobbin-com",
+          "name": "Mobbin (Higgsfield Web)",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "gallery",
+            "app-flows"
+          ],
+          "note": "顶级真实产品交互流与页面截图参考（收藏了 Higgsfield Web）",
+          "bookmarks": [
+            {
+              "title": "Higgsfield Web | Mobbin",
+              "url": "https://mobbin.com/apps/higgsfield-web-b049aded-a252-4a24-adcb-5e18fa82465c/56cad2f3-16b1-472e-8058-e44151078cda/screens"
+            }
+          ]
+        },
+        {
+          "id": "detail-design",
+          "name": "Detail.design",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "gallery",
+            "craft"
+          ],
+          "note": "专注微交互与界面细节打磨的设计画廊",
+          "bookmarks": [
+            {
+              "title": "Detail · Where craft lives",
+              "url": "https://detail.design/"
+            }
+          ]
+        },
+        {
+          "id": "inspora-design",
+          "name": "Inspora",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "gallery",
+            "uiux"
+          ],
+          "note": "视觉与界面设计灵感聚合站",
+          "bookmarks": [
+            {
+              "title": "Inspora",
+              "url": "https://www.inspora.design/"
+            }
+          ]
+        },
+        {
+          "id": "collectui-com",
+          "name": "CollectUI",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "gallery",
+            "daily-ui"
+          ],
+          "note": "按页面类型归类的每日 UI 设计灵感库",
+          "bookmarks": [
+            {
+              "title": "CollectUI - Daily Design Inspiration",
+              "url": "https://collectui.com/"
+            }
+          ]
+        },
+        {
+          "id": "designeer-xyz",
+          "name": "Designeer",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "directory",
+            "tools"
+          ],
+          "note": "精选设计工具、组件与灵感目录",
+          "bookmarks": [
+            {
+              "title": "Designeer: Curated design tools, components & inspiration",
+              "url": "https://designeer.xyz/"
+            }
+          ]
+        },
+        {
+          "id": "designbookmark-com",
+          "name": "DesignBookmark",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "directory",
+            "motion",
+            "ai-tools"
+          ],
+          "note": "精选设计/动效/AI 工具导航（Motion、Marblism、Wispr Flow）",
+          "bookmarks": [
+            {
+              "title": "Marblism, AI Agents | DesignBookmark",
+              "url": "https://designbookmark.com/tool/marblism"
+            },
+            {
+              "title": "349 Best AI Tools & Websites (2026) | DesignBookmark",
+              "url": "https://designbookmark.com/tool/wispr-flow"
+            },
+            {
+              "title": "Motion | DesignBookmark",
+              "url": "https://designbookmark.com/motion"
+            }
+          ]
+        },
+        {
+          "id": "bluma-design",
+          "name": "Bluma",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "gallery",
+            "design"
+          ],
+          "note": "设计美学参考站",
+          "bookmarks": [
+            {
+              "title": "Bluma",
+              "url": "https://bluma.design/"
+            }
+          ]
+        },
+        {
+          "id": "chanhdai-com",
+          "name": "Chánh Đại Bookmarks",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "bookmarks",
+            "design-engineering"
+          ],
+          "note": "设计工程师精选前端资源书签集",
+          "bookmarks": [
+            {
+              "title": "Bookmarks – Chánh Đại",
+              "url": "https://chanhdai.com/bookmarks"
+            }
+          ]
+        },
+        {
+          "id": "x-com",
+          "name": "X / Twitter 精选设计资源贴",
+          "category": "design-inspiration-x-threads",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "twitter",
+            "curated-list",
+            "design-md"
+          ],
+          "note": "7 条高质量推文收藏：含 getdesign.md、DESIGN.md 合集、乐高式防 AI 味工作流、5 个显贵组件库、RicoUI 等",
+          "bookmarks": [
+            {
+              "title": "(2) Peng on X: \"TOP WEBSITES TO GET DESIGN INSPIRATION save these for later 👇 1. https://t.co/mwDr0s7Ymc 2. https://t.co/H7dmt3fY7i 3. https://t.co/JAwJQSZ2it 4. https://t.co/wVZmjIMOCe 5. getdesign.md 6. https://t.co/nxXD2by11k 7. https://t.co/BGVKDEbHdC 8. https://t.co/hjhMRAlF7o 9. https://t.co/q7HXWijEQV\" / X",
+              "url": "https://x.com/pengsonal/status/2095898411233071402"
+            },
+            {
+              "title": "(2) Machina on X: \"i finally cracked frontend design with AI... without using any skill frontend needs taste to not look like slop, and i'm more of an engineer than an artist, so i'm genuinely bad at it my way around it: collecting inspirations and modules from other people, building a lego of https://t.co/c5PHosjS3s\" / X",
+              "url": "https://x.com/EXM7777/status/2092250905655812121"
+            },
+            {
+              "title": "(2) Csaba Kissi on X: \"https://t.co/2vNBUZ7Fdf - 60 components with 2670 examples https://t.co/2lzdhJOlae - Micro-interactions UI component library for developers https://t.co/o8vWuDpqcU - App shots gallery https://t.co/IOxtZ0pduS - One workspace for Claude, Codex, and any coding agent. https://t.co/C9vF8nsY5W\" / X",
+              "url": "https://x.com/csaba_kissi/status/2097206925264118197"
+            },
+            {
+              "title": "(2) Nero on X: \"Best DESIGN.md Resources for AI Coding, save this 👇 https://t.co/XoJEHGXjcd https://t.co/gciPhu6Tyf https://t.co/oO3d1b4ObI https://t.co/y7A2Y6eyPb https://t.co/KPTb1kZddi https://t.co/3FeNRSx5BA https://t.co/1rkKn7eNG3 https://t.co/c7RHg13chZ What Did I Miss? https://t.co/IwqNUVEXrJ\" / X",
+              "url": "https://x.com/neropursue/status/2098373201210278090"
+            },
+            {
+              "title": "(1) lumxss on X: \"程序员最容易卡住的，有时候不是代码，而是 UI 审美。 我的懒人玩法：找现成的漂亮组件，直接丢给 AI Agent，让它自己挑、自己改、自己塞进项目。 这 5 个站先收藏： 1️⃣ Beautiful UI — https://t.co/xQtKUXWIN0 2️⃣ BeUI — https://t.co/eyFa5U5elV 3️⃣ Rare UI — https://t.co/PdW48cN5cE 4️⃣\" / X",
+              "url": "https://x.com/bkdgiffug/status/2101478951285879018"
+            },
+            {
+              "title": "(2) KASUN on X: \"START shipping with these freshly cooked #UIs. 5 more libraries that make your UI look expensive: 1. uiarc → https://t.co/PLJRSX0YxZ @uiarcdev 2. spaceui → https://t.co/K3qgaUBGoR @adrielzimbril 3. componentry → https://t.co/ENY3yh6UUs @harshjdhv 4. skecher ui → https://t.co/xR6l4QCkhd\" / X",
+              "url": "https://x.com/kasuncfdo/status/2105153177658306745"
+            },
+            {
+              "title": "(3) RicoUI (@ricouii) / X",
+              "url": "https://x.com/ricouii"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interactive-demos-and-cleanup",
+      "title": "九、Web 创意互动体验 Demo & 疑似误放 / 已失效链接",
+      "subtitle": "含 3 个 Web 互动体验 Demo 以及 3 条建议移出或清理的非前端/404 链接",
+      "defaultNamespace": "cleanup",
+      "sourceCount": 6,
+      "bookmarkCount": 6,
+      "sources": [
+        {
+          "id": "doodleshooter-vercel-app",
+          "name": "Doodle District",
+          "category": "interactive-demos-and-cleanup",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "demo",
+            "interactive-web"
+          ],
+          "note": "Web 创意互动体验 Demo（可参考动效与画布交互）",
+          "bookmarks": [
+            {
+              "title": "Doodle District",
+              "url": "https://doodleshooter.vercel.app/"
+            }
+          ]
+        },
+        {
+          "id": "uffv-de",
+          "name": "风铃小城 · 千米攀登",
+          "category": "interactive-demos-and-cleanup",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "demo",
+            "interactive-web"
+          ],
+          "note": "Web 创意互动体验 Demo",
+          "bookmarks": [
+            {
+              "title": "风铃小城 · 千米攀登",
+              "url": "https://uffv.de/"
+            }
+          ]
+        },
+        {
+          "id": "saltline-harbor-shooter-app-workbuddy-host",
+          "name": "SALTLINE · 盐线港",
+          "category": "interactive-demos-and-cleanup",
+          "priority": "reference",
+          "suggestedNamespace": "inspiration",
+          "stackTags": [
+            "demo",
+            "interactive-web"
+          ],
+          "note": "Web 互动射击/场景体验 Demo",
+          "bookmarks": [
+            {
+              "title": "SALTLINE · 盐线港",
+              "url": "https://saltline-harbor-shooter.app.workbuddy.host/?sharecode=3KBNP7DTK3"
+            }
+          ]
+        },
+        {
+          "id": "github-com-eatmoreduck-boss-zhipin-scraper",
+          "name": "eatmoreduck/boss-zhipin-scraper（建议移出）",
+          "category": "interactive-demos-and-cleanup",
+          "priority": "cleanup",
+          "suggestedNamespace": "cleanup",
+          "stackTags": [
+            "cleanup",
+            "scraper"
+          ],
+          "note": "Boss直聘 Chrome-CDP 爬虫工具，与前端设计无关，建议移出收藏夹",
+          "bookmarks": [
+            {
+              "title": "eatmoreduck/boss-zhipin-scraper： Boss直聘爬虫 / BOSS直聘职位数据抓取工具，基于 Chrome CDP 协议复用真实登录态，绕过字体反爬，输出明文薪资 JSON/CSV + 薪资技能分析。一款基于Chrome-CDP的BOSS Zhipin工作抓取/爬虫。",
+              "url": "https://github.com/eatmoreduck/boss-zhipin-scraper"
+            }
+          ]
+        },
+        {
+          "id": "github-com-shouzhuo03-shouzhuo-video-projects",
+          "name": "Shouzhuo-Video-Projects（建议移出）",
+          "category": "interactive-demos-and-cleanup",
+          "priority": "cleanup",
+          "suggestedNamespace": "cleanup",
+          "stackTags": [
+            "cleanup",
+            "video"
+          ],
+          "note": "视频制作工程文件仓库，与前端设计无关，建议移出",
+          "bookmarks": [
+            {
+              "title": "Shouzhuo03/Shouzhuo-Video-Projects: Project files for three of my previously published videos.",
+              "url": "https://github.com/Shouzhuo03/Shouzhuo-Video-Projects"
+            }
+          ]
+        },
+        {
+          "id": "github-com-yujunzhixue-dsh-purge",
+          "name": "YuJunZhiXue/dsh-purge（404 失效）",
+          "category": "interactive-demos-and-cleanup",
+          "priority": "cleanup",
+          "suggestedNamespace": "cleanup",
+          "stackTags": [
+            "cleanup",
+            "broken-404"
+          ],
+          "note": "收藏标题已显示 Page not found，仓库已删除或私有化，建议清理",
+          "bookmarks": [
+            {
+              "title": "Page not found · GitHub",
+              "url": "https://github.com/YuJunZhiXue/dsh-purge"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

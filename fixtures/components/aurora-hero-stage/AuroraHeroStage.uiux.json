@@ -1,0 +1,23 @@
+{
+  "id": "aurora-hero-stage",
+  "displayName": "Aurora Hero Stage / 极光动态首屏舞台",
+  "version": "1.0.0",
+  "tier": "block",
+  "category": "hero-landing",
+  "summary": "原生 HTML/CSS 多层流动极光网格背景首屏，支持磁吸主按钮、品牌渐变光晕与 prefers-reduced-motion 自动降级，适合产品发布会与高视觉冲击落地页。",
+  "useCases": [
+    "AI 产品发布首屏 Hero 区域",
+    "高质感品牌落地页视觉开场"
+  ],
+  "antiPatterns": [
+    "避免在极光背景上使用低对比度细体正文"
+  ],
+  "visualTags": ["aurora-gradient", "ambient-mesh", "hero-banner", "editorial"],
+  "interactionPrimitives": ["ambient-motion", "magnetic-cta", "reduced-motion-aware"],
+  "provenance": {
+    "originType": "open-source-curated",
+    "sourceRepo": "curated-html-motion",
+    "license": "MIT"
+  },
+  "qualityScore": 93
+}

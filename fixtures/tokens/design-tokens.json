@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "cssRootVariables": {
+    "--surface-canvas": "#090b10",
+    "--surface-elevated": "#111622",
+    "--surface-glass": "rgba(255, 255, 255, 0.045)",
+    "--border-subtle": "rgba(255, 255, 255, 0.10)",
+    "--text-primary": "#f5f7fb",
+    "--text-secondary": "#9aa4b8",
+    "--accent-primary": "#6366f1",
+    "--accent-cyan": "#22d3ee",
+    "--radius-card": "18px",
+    "--motion-spring": "cubic-bezier(0.22, 1, 0.36, 1)"
+  },
+  "domains": {
+    "color": {
+      "canvas": { "value": "#090b10", "cssVar": "--surface-canvas", "description": "Deep obsidian application canvas" },
+      "elevated": { "value": "#111622", "cssVar": "--surface-elevated", "description": "Card and popover surface" },
+      "primary": { "value": "#6366f1", "cssVar": "--accent-primary", "description": "Primary interactive indigo accent" },
+      "cyan": { "value": "#22d3ee", "cssVar": "--accent-cyan", "description": "Secondary spotlight/glow accent" }
+    },
+    "typography": {
+      "sans": { "value": "Inter, ui-sans-serif, system-ui, sans-serif", "cssVar": "--font-sans", "description": "Primary UI typeface" },
+      "mono": { "value": "JetBrains Mono, ui-monospace, monospace", "cssVar": "--font-mono", "description": "Numeric and code typeface" }
+    },
+    "spacing": {
+      "section": { "value": "64px", "cssVar": "--space-section", "description": "Vertical rhythm between major blocks" },
+      "cardPadding": { "value": "24px", "cssVar": "--space-card", "description": "Default internal card inset" }
+    },
+    "radius": {
+      "card": { "value": "18px", "cssVar": "--radius-card", "description": "Primary card border radius" },
+      "pill": { "value": "999px", "cssVar": "--radius-pill", "description": "Chips and segmented controls" }
+    },
+    "shadow": {
+      "glow": { "value": "0 0 40px -12px rgba(99, 102, 241, 0.45)", "cssVar": "--shadow-glow", "description": "Ambient focal glow" }
+    },
+    "motion": {
+      "spring": { "value": "cubic-bezier(0.22, 1, 0.36, 1)", "cssVar": "--motion-spring", "description": "Primary spring-out easing curve" },
+      "durationFast": { "value": "180ms", "cssVar": "--duration-fast", "description": "Micro-interaction hover/press timing" }
+    }
+  }
+}

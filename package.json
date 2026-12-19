@@ -1,0 +1,42 @@
+{
+  "name": "uiux-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "OCULI Studio & UIUX-Agent — Open-source UI component hub, MCP server, anti-leak dual-plane retrieval & AI UI synthesis engine",
+  "homepage": "https://github.com/lozehq/uiux-agent",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lozehq/uiux-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lozehq/uiux-agent/issues"
+  },
+  "packageManager": "pnpm@10.18.0",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "pnpm -r --stream build",
+    "typecheck": "pnpm -r --stream typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "ingest:demo": "pnpm --filter @uiux-agent/ingest exec tsx src/cli.ts --source ../../fixtures/components --tokens ../../fixtures/tokens/design-tokens.json --db ../../data/registry.sqlite --namespace default --no-llm",
+    "ingest:demo:llm": "pnpm --filter @uiux-agent/ingest exec tsx src/cli.ts --source ../../fixtures/components --tokens ../../fixtures/tokens/design-tokens.json --db ../../data/registry.sqlite --namespace default",
+    "ingest:style-library": "pnpm --filter @uiux-agent/ingest exec tsx src/cli.ts --style-library ../../style-library --exclude-sources uiux-native --tokens ../../fixtures/tokens/design-tokens.json --db ../../data/registry.sqlite --namespace default --no-llm",
+    "dev:server": "pnpm --filter @uiux-agent/server exec tsx src/server.ts",
+    "sync:styles": "node scripts/sync-style-library.mjs",
+    "export:permissive-styles": "node scripts/export-permissive-style-library.mjs",
+    "audit:style-library": "tsx scripts/audit-style-library.mts",
+    "audit:studio-previews": "tsx scripts/audit-studio-previews.mts",
+    "trace:sample": "tsx scripts/sample-trace.mts",
+    "dev:studio": "pnpm --filter @uiux-agent/studio exec tsx src/server.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}

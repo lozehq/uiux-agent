@@ -1,0 +1,506 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1560" viewBox="0 0 1920 1560" role="img" aria-labelledby="title desc">
+  <title id="title">UIUX Agent 最终产品架构设计图 V2</title>
+  <desc id="desc">UIUX Agent V2 完整产品架构：包含宿主项目上下文接入、双平面信任边界、UI IR 多轮增量微调快路径、兼容契约求解、性能预算前置、隔离执行沙箱、快深分级质量门禁与多模态视觉自审、双级权限交付、离线资产标准化准入与黄金评测闭环。</desc>
+  <defs>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="zone2Grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F7FF"/>
+      <stop offset="100%" stop-color="#FAF8FF"/>
+    </linearGradient>
+    <linearGradient id="zone3Grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#F0FDFA"/>
+    </linearGradient>
+    <linearGradient id="zone5Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAFCFF"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-12%" y="-12%" width="124%" height="132%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#059669"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/>
+    </marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Inter, sans-serif; }
+      .sec-title { font-size: 19px; font-weight: 800; fill: #0F172A; }
+      .sec-sub { font-size: 12px; font-weight: 600; fill: #64748B; letter-spacing: 0.6px; }
+      .card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; }
+      .card-title { font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .card-body { font-size: 12.5px; font-weight: 400; fill: #475569; }
+      .chip-title { font-size: 13px; font-weight: 700; fill: #1E293B; }
+      .chip-sub { font-size: 11.5px; font-weight: 500; fill: #64748B; }
+      .badge-text { font-size: 11.5px; font-weight: 700; }
+      .flow-slate { stroke: #475569; stroke-width: 2; fill: none; marker-end: url(#arrowSlate); }
+      .flow-indigo { stroke: #4F46E5; stroke-width: 2.2; fill: none; marker-end: url(#arrowIndigo); }
+      .flow-purple-dash { stroke: #7C3AED; stroke-width: 2.2; stroke-dasharray: 6 4; fill: none; marker-end: url(#arrowPurple); }
+      .flow-emerald { stroke: #059669; stroke-width: 2.2; fill: none; marker-end: url(#arrowEmerald); }
+      .flow-teal { stroke: #0D9488; stroke-width: 2.2; fill: none; marker-end: url(#arrowTeal); }
+      .flow-amber { stroke: #D97706; stroke-width: 2.2; fill: none; marker-end: url(#arrowAmber); }
+      .flow-red-dash { stroke: #DC2626; stroke-width: 2; stroke-dasharray: 5 4; fill: none; marker-end: url(#arrowRed); }
+      .flow-blue { stroke: #2563EB; stroke-width: 2; fill: none; marker-end: url(#arrowBlue); }
+    </style>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect width="1920" height="1560" fill="#F4F7FB"/>
+  <circle cx="1860" cy="40" r="210" fill="#E0E7FF" opacity="0.45"/>
+  <circle cx="60" cy="1480" r="190" fill="#CCFBF1" opacity="0.45"/>
+
+  <!-- ================= HEADER (y=24..116) ================= -->
+  <rect x="84" y="24" width="308" height="26" rx="13" fill="#E0E7FF"/>
+  <text x="238" y="41" text-anchor="middle" class="badge-text" fill="#4338CA" letter-spacing="0.8">FINAL PRODUCT ARCHITECTURE · V2</text>
+  <text x="84" y="85" font-size="33" font-weight="800" fill="#0F172A">UIUX Agent · 生成式界面产品架构 V2</text>
+  <text x="84" y="112" font-size="14.5" font-weight="500" fill="#475569">双路径增量编排 · 兼容契约融合 · 性能预算前置 · 分级门禁与视觉自审 · 双平面隔离沙箱 · 离线资产进化</text>
+
+  <rect x="1348" y="28" width="500" height="84" rx="18" fill="url(#headerGrad)" filter="url(#cardShadow)"/>
+  <text x="1598" y="57" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E0E7FF" letter-spacing="0.6">V2 核心产品策略</text>
+  <text x="1598" y="88" text-anchor="middle" font-size="18.5" font-weight="700" fill="#FFFFFF">先复用，再兼容组合，按需创造，实测精修交付</text>
+
+  <!-- ================= ZONE 1: USER INTENT & HOST CONTEXT (y=130..226) ================= -->
+  <rect x="84" y="130" width="1764" height="96" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="106" y="154" font-size="13" font-weight="800" fill="#334155">ZONE 1 · 用户意图、宿主项目上下文与接入端</text>
+  <rect x="404" y="139" width="352" height="22" rx="11" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="580" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">不可信客户端域 · 仅持轻量 SDK / CLI / MCP · 本地 0 母源码</text>
+
+  <!-- Prompt Box -->
+  <rect x="106" y="168" width="586" height="46" rx="12" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <circle cx="131" cy="191" r="14" fill="#4F46E5"/>
+  <circle cx="131" cy="187" r="4.5" fill="#FFFFFF"/>
+  <path d="M123 200 C124 193, 138 193, 139 200" fill="#FFFFFF"/>
+  <text x="155" y="196" font-size="14.5" font-weight="600" fill="#1E1B4B">“生成好看、流畅、细节完善，且能直接落地到现有项目的前端界面”</text>
+
+  <!-- 5 Input Chips -->
+  <g>
+    <rect x="708" y="168" width="214" height="46" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="815" y="187" text-anchor="middle" class="chip-title">宿主项目上下文</text>
+    <text x="815" y="205" text-anchor="middle" class="chip-sub">package.json · TW · Figma</text>
+
+    <rect x="934" y="168" width="214" height="46" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1041" y="187" text-anchor="middle" class="chip-title">品牌与参考约束</text>
+    <text x="1041" y="205" text-anchor="middle" class="chip-sub">风格 · 参考图 · 已有组件</text>
+
+    <rect x="1160" y="168" width="214" height="46" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1267" y="187" text-anchor="middle" class="chip-title">目标技术栈基线</text>
+    <text x="1267" y="205" text-anchor="middle" class="chip-sub">React 19 · Next · Vue · TW4</text>
+
+    <rect x="1386" y="168" width="214" height="46" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1493" y="187" text-anchor="middle" class="chip-title">平台与性能预算</text>
+    <text x="1493" y="205" text-anchor="middle" class="chip-sub">首屏体积 · 端侧 · 动效等级</text>
+
+    <rect x="1612" y="168" width="216" height="46" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1720" y="187" text-anchor="middle" class="chip-title">接入与交付形态</text>
+    <text x="1720" y="205" text-anchor="middle" class="chip-sub">Studio · CLI · MCP · PR Diff</text>
+  </g>
+
+  <!-- Arrow Zone 1 -> Zone 2 (Card 01) -->
+  <path d="M245 226 L245 249" class="flow-indigo"/>
+
+  <!-- ================= ZONE 2: ONLINE ORCHESTRATION HUB (y=252..624) ================= -->
+  <rect x="84" y="252" width="1764" height="372" rx="22" fill="url(#zone2Grad)" stroke="#C7D2FE" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="106" y="284" class="sec-title">ZONE 2 · 在线 AI 设计编排与增量迭代中枢</text>
+  <text x="502" y="284" class="sec-sub">DUAL-PATH ORCHESTRATION · COMPATIBILITY FIRST · PERFORMANCE-BY-DESIGN</text>
+  <rect x="1464" y="266" width="364" height="26" rx="13" fill="#EDE9FE" stroke="#DDD6FE"/>
+  <text x="1646" y="283" text-anchor="middle" class="badge-text" fill="#6D28D9">虚线框划分 Plane A（公开规划）与 Plane B（云端私密）</text>
+
+  <!-- PLANE A Trust Boundary Box (x=104..938, w=834) -->
+  <rect x="104" y="302" width="834" height="172" rx="16" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <rect x="120" y="311" width="538" height="20" rx="10" fill="#E2E8F0"/>
+  <text x="389" y="325" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">PLANE A · 公开能力规划域（仅读脱敏能力契约 / 性能画像 / 质量分，零母源码）</text>
+
+  <!-- Card 01 -->
+  <rect x="120" y="338" width="250" height="124" rx="14" fill="#FFFFFF" stroke="#CBD5E1" filter="url(#cardShadow)"/>
+  <text x="136" y="359" class="card-kicker" fill="#4F46E5">01 · UNDERSTAND</text>
+  <text x="136" y="384" class="card-title">理解意图与预算</text>
+  <text x="136" y="406" class="card-body">解析场景、用户与宿主项目约束</text>
+  <text x="136" y="425" class="card-body">确立品牌方向与硬性性能预算</text>
+  <rect x="136" y="435" width="154" height="20" rx="10" fill="#EEF2FF"/>
+  <text x="213" y="449" text-anchor="middle" font-size="11" font-weight="700" fill="#4338CA">快模型 + 仓库上下文解析</text>
+  <path d="M370 400 L394 400" class="flow-slate"/>
+
+  <!-- Card 02 -->
+  <rect x="396" y="338" width="250" height="124" rx="14" fill="#FFFFFF" stroke="#CBD5E1" filter="url(#cardShadow)"/>
+  <text x="412" y="359" class="card-kicker" fill="#4F46E5">02 · PLAN</text>
+  <text x="412" y="384" class="card-title">规划体验与预算</text>
+  <text x="412" y="406" class="card-body">信息架构、布局骨架与视觉层级</text>
+  <text x="412" y="425" class="card-body">分配区块性能预算与交互规范</text>
+  <rect x="412" y="435" width="150" height="20" rx="10" fill="#EEF2FF"/>
+  <text x="487" y="449" text-anchor="middle" font-size="11" font-weight="700" fill="#4338CA">强推理 + 可执行设计技能</text>
+  <path d="M646 400 L670 400" class="flow-slate"/>
+
+  <!-- Card 03 -->
+  <rect x="672" y="338" width="250" height="124" rx="14" fill="#FFFFFF" stroke="#A5B4FC" filter="url(#cardShadow)"/>
+  <text x="688" y="359" class="card-kicker" fill="#4338CA">03 · MATCH &amp; ROUTE</text>
+  <text x="688" y="384" class="card-title">资产检索与置信路由</text>
+  <text x="688" y="406" class="card-body">双语混合检索 + 性能/规则硬过滤</text>
+  <text x="688" y="425" class="card-body">高复用 · 中扩展 · 低则按需创造</text>
+  <rect x="688" y="435" width="166" height="20" rx="10" fill="#EEF2FF"/>
+  <text x="771" y="449" text-anchor="middle" font-size="11" font-weight="700" fill="#4338CA">Tier 1 优先 · 性能画像排序</text>
+
+  <!-- Arrow crossing Trust Boundary Plane A -> Plane B -->
+  <path d="M922 400 L1008 400" class="flow-indigo"/>
+  <rect x="934" y="376" width="64" height="19" rx="9.5" fill="#4F46E5"/>
+  <text x="966" y="389" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">ID + 方案</text>
+
+  <!-- PLANE B Trust Boundary Box (x=994..1828, w=834) -->
+  <rect x="994" y="302" width="834" height="172" rx="16" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <rect x="1010" y="311" width="566" height="20" rx="10" fill="#EDE9FE"/>
+  <text x="1293" y="325" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6D28D9">PLANE B · 受控云端私密合成域（母源码、依赖闭包与扩展指南仅内网可读，禁透出）</text>
+
+  <!-- Card 04 -->
+  <rect x="1010" y="338" width="250" height="124" rx="14" fill="#FFFFFF" stroke="#C4B5FD" filter="url(#cardShadow)"/>
+  <text x="1026" y="359" class="card-kicker" fill="#7C3AED">04 · RESOLVE</text>
+  <text x="1026" y="384" class="card-title">兼容契约求解</text>
+  <text x="1026" y="406" class="card-body">锁死唯一 CSS / 动效 / 图标技术栈</text>
+  <text x="1026" y="425" class="card-body">校验依赖冲突与跨组件 Slot 协议</text>
+  <rect x="1026" y="435" width="166" height="20" rx="10" fill="#F3E8FF"/>
+  <text x="1109" y="449" text-anchor="middle" font-size="11" font-weight="700" fill="#6D28D9">确定性求解 · 防万国牌拼装</text>
+  <path d="M1260 400 L1284 400" class="flow-purple-dash"/>
+
+  <!-- Card 05 -->
+  <rect x="1286" y="338" width="250" height="124" rx="14" fill="#FFFFFF" stroke="#C4B5FD" filter="url(#cardShadow)"/>
+  <text x="1302" y="359" class="card-kicker" fill="#7C3AED">05 · COMPOSE / CREATE</text>
+  <text x="1302" y="384" class="card-title">融合 · 复用 · 按需创造</text>
+  <text x="1302" y="406" class="card-body">内网读取母源码与依赖闭包组装</text>
+  <text x="1302" y="425" class="card-body">统一语义 Token/状态 · 缺口新造</text>
+  <rect x="1302" y="435" width="154" height="20" rx="10" fill="#F3E8FF"/>
+  <text x="1379" y="449" text-anchor="middle" font-size="11" font-weight="700" fill="#6D28D9">强推理 + 视觉素材/文案</text>
+  <path d="M1536 400 L1560 400" class="flow-indigo"/>
+
+  <!-- Card 06 -->
+  <rect x="1562" y="338" width="250" height="124" rx="14" fill="#0F172A" filter="url(#cardShadow)"/>
+  <text x="1578" y="359" class="card-kicker" fill="#A5B4FC">06 · ENGINEER</text>
+  <text x="1578" y="384" font-size="16" font-weight="700" fill="#FFFFFF">生成现代代码</text>
+  <text x="1578" y="406" font-size="12.5" fill="#CBD5E1">按版本化框架基线输出类型代码</text>
+  <text x="1578" y="425" font-size="12.5" fill="#CBD5E1">默认分包懒加载与降级动效策略</text>
+  <rect x="1578" y="435" width="174" height="20" rx="10" fill="#1E293B"/>
+  <text x="1665" y="449" text-anchor="middle" font-size="11" font-weight="700" fill="#38BDF8">最新最佳实践 · 性能友好</text>
+
+  <!-- Row 2B: Stateful UI IR & Fast Path (y=488..556) -->
+  <rect x="104" y="488" width="1724" height="68" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="120" y="500" width="132" height="22" rx="11" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="186" y="515" text-anchor="middle" class="badge-text" fill="#B45309">UI IR 状态中枢</text>
+  <text x="266" y="516" font-size="14" font-weight="700" fill="#78350F">结构化页面组件实例图（Page Graph）</text>
+  <text x="120" y="542" font-size="12.5" fill="#92400E">持久化布局树 · 资产 ID/版本 · Props/Slots · Token 覆写 · 定制 Patch · 支持版本快照、撤销与 A/B 对比</text>
+
+  <rect x="894" y="498" width="918" height="48" rx="11" fill="#FFFFFF" stroke="#FCD34D"/>
+  <rect x="908" y="511" width="128" height="22" rx="11" fill="#F59E0B"/>
+  <text x="972" y="526" text-anchor="middle" class="badge-text" fill="#FFFFFF">多轮微调快路径</text>
+  <text x="1052" y="527" font-size="12.5" font-weight="600" fill="#78350F">画布点选 / 对话定位节点  →  局部 Token / Props / 单区块 Patch  →  秒级热更新，不破坏已确认区域</text>
+
+  <!-- Subtle connectors between UI IR and Planning/Synthesis -->
+  <path d="M521 488 L521 476" stroke="#D97706" stroke-width="1.8" stroke-dasharray="3 3" fill="none" marker-end="url(#arrowAmber)"/>
+  <path d="M1411 488 L1411 476" stroke="#D97706" stroke-width="1.8" stroke-dasharray="3 3" fill="none" marker-end="url(#arrowAmber)"/>
+
+  <!-- Row 2C: Model Tiering & Deterministic Offload (y=568..610) -->
+  <rect x="104" y="568" width="1724" height="42" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="118" y="578" width="112" height="22" rx="11" fill="#E0F2FE"/>
+  <text x="174" y="593" text-anchor="middle" class="badge-text" fill="#0369A1">轻量快模型</text>
+  <text x="242" y="594" font-size="12.5" fill="#334155">意图解析、检索改写、局部样式与文案微调</text>
+
+  <line x1="598" y1="576" x2="598" y2="602" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="616" y="578" width="134" height="22" rx="11" fill="#EDE9FE"/>
+  <text x="683" y="593" text-anchor="middle" class="badge-text" fill="#6D28D9">强推理 + VLM</text>
+  <text x="762" y="594" font-size="12.5" fill="#334155">体验规划、复杂组件融合、多模态视觉自审与疑难修复</text>
+
+  <line x1="1192" y1="576" x2="1192" y2="602" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1210" y="578" width="166" height="22" rx="11" fill="#DCFCE7"/>
+  <text x="1293" y="593" text-anchor="middle" class="badge-text" fill="#15803D">确定性工具 · 0 Token</text>
+  <text x="1388" y="594" font-size="12.5" fill="#334155">兼容求解、编译类型、Token 扫描、DOM 几何与性能/许可审计</text>
+
+  <!-- ================= INTER-BAND ARROWS: ZONE 2 <-> ZONE 3 (y=624..660) ================= -->
+  <!-- Forward: 06 ENGINEER -> ZONE 3 Sandbox -->
+  <path d="M1687 624 L1687 642 L1090 642 L1090 658" class="flow-indigo"/>
+  <rect x="1312" y="631" width="176" height="21" rx="10.5" fill="#EEF2FF" stroke="#818CF8"/>
+  <text x="1400" y="645" text-anchor="middle" font-size="11" font-weight="700" fill="#4338CA">待验证产物（代码 + 依赖）</text>
+
+  <!-- Backward: ZONE 3 Backtrack Repair -> ZONE 2 -->
+  <path d="M640 660 L640 626" class="flow-red-dash"/>
+  <rect x="444" y="631" width="392" height="21" rx="10.5" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="640" y="645" text-anchor="middle" font-size="11" font-weight="700" fill="#B91C1C">失败定向回退修复（03 换组件 / 05 重融合 / 06 修代码，上限 2~3 轮）</text>
+
+  <!-- ================= ZONE 3: ISOLATED SANDBOX & TIERED QUALITY GATES (y=660..1056) ================= -->
+  <rect x="84" y="660" width="1164" height="396" rx="22" fill="url(#zone3Grad)" stroke="#6EE7B7" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="106" y="692" class="sec-title">ZONE 3 · 隔离执行沙箱与分级工程质量门禁</text>
+  <text x="506" y="692" class="sec-sub">ISOLATED SANDBOX · TIERED GATES</text>
+  <rect x="844" y="674" width="384" height="25" rx="12.5" fill="#D1FAE5" stroke="#6EE7B7"/>
+  <text x="1036" y="691" text-anchor="middle" class="badge-text" fill="#065F46">独立预览子域 · 虚拟文件系统 · 无头浏览器池 · 资源与出网配额</text>
+
+  <!-- Tier 1 Fast Gate -->
+  <rect x="104" y="712" width="1124" height="96" rx="15" fill="#FFFFFF" stroke="#34D399" stroke-width="1.4"/>
+  <rect x="116" y="724" width="132" height="72" rx="11" fill="#D1FAE5"/>
+  <text x="182" y="747" text-anchor="middle" font-size="13" font-weight="800" fill="#065F46">TIER 1 快门禁</text>
+  <text x="182" y="766" text-anchor="middle" font-size="11.5" font-weight="600" fill="#047857">秒级阻断校验</text>
+  <text x="182" y="784" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">通过即流式预览</text>
+
+  <rect x="262" y="724" width="466" height="72" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="278" y="748" font-size="14.5" font-weight="700" fill="#0F172A">G1 · 编译、类型与依赖白名单</text>
+  <text x="278" y="770" class="card-body">在虚拟文件系统内按版本化框架基线构建，严禁宿主目录逃逸与未授权包</text>
+  <text x="278" y="788" font-size="11.5" font-weight="600" fill="#0D9488">确定性编译器 + 依赖策略校验</text>
+
+  <rect x="742" y="724" width="470" height="72" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="758" y="748" font-size="14.5" font-weight="700" fill="#0F172A">G2 · 静态 Token 与安全边界扫描</text>
+  <text x="758" y="770" class="card-body">拦截硬编码样式污染、母组件内部注释残留、内部路径及非安全脚本模式</text>
+  <text x="758" y="788" font-size="11.5" font-weight="600" fill="#0D9488">零源码泄露前置防线</text>
+
+  <!-- Tier 2 Deep Gate -->
+  <rect x="104" y="822" width="1124" height="132" rx="15" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+  <rect x="116" y="834" width="132" height="108" rx="11" fill="#CCFBF1"/>
+  <text x="182" y="866" text-anchor="middle" font-size="13" font-weight="800" fill="#115E59">TIER 2 深门禁</text>
+  <text x="182" y="888" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0F766E">异步视觉精修 +</text>
+  <text x="182" y="908" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D9488">导出/发布强阻断</text>
+
+  <rect x="262" y="834" width="308" height="108" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="278" y="859" font-size="14.5" font-weight="700" fill="#0F172A">G3 · DOM 几何 + VLM 视觉自审</text>
+  <text x="278" y="882" class="card-body">多视口探测溢出、遮挡、对比度与破图</text>
+  <text x="278" y="902" class="card-body">真实截图多模态评审留白、层级与美感</text>
+  <text x="278" y="925" font-size="11.5" font-weight="600" fill="#7C3AED">自动提交细节打磨 Patch</text>
+
+  <rect x="584" y="834" width="308" height="108" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="600" y="859" font-size="14.5" font-weight="700" fill="#0F172A">G4 · 真实交互、焦点与 A11y</text>
+  <text x="600" y="882" class="card-body">无头浏览器真实点击、表单与键盘导航</text>
+  <text x="600" y="902" class="card-body">验证空态/加载/错误态与 Reduced Motion</text>
+  <text x="600" y="925" font-size="11.5" font-weight="600" fill="#0D9488">保障真实可用与无障碍结构</text>
+
+  <rect x="906" y="834" width="306" height="108" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="922" y="859" font-size="14.5" font-weight="700" fill="#0F172A">G5 · 实测性能预算与合规审计</text>
+  <text x="922" y="882" class="card-body">采样 LCP / CLS / INP / 长任务 / 动画 FPS</text>
+  <text x="922" y="902" class="card-body">验证上游许可证、归属清单与导出脱敏</text>
+  <text x="922" y="925" font-size="11.5" font-weight="600" fill="#059669">实测结果同步反哺资产画像</text>
+
+  <!-- Targeted Backtrack & Circuit Breaker Strip -->
+  <rect x="104" y="968" width="1124" height="70" rx="13" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.3"/>
+  <text x="122" y="991" font-size="13" font-weight="800" fill="#991B1B">定向回退与熔断治理（最大修复 2~3 轮，避免无限修复烧 Token）</text>
+  <rect x="122" y="1001" width="296" height="26" rx="13" fill="#FFFFFF" stroke="#FECACA"/>
+  <text x="270" y="1018" text-anchor="middle" font-size="12" font-weight="600" fill="#B91C1C">编译 / 类型 / 依赖错 → 回退 06 修复</text>
+  <rect x="432" y="1001" width="356" height="26" rx="13" fill="#FFFFFF" stroke="#FECACA"/>
+  <text x="610" y="1018" text-anchor="middle" font-size="12" font-weight="600" fill="#B91C1C">视觉 / 布局 / 交互不达标 → 回退 05 或 02 重调</text>
+  <rect x="802" y="1001" width="410" height="26" rx="13" fill="#FFFFFF" stroke="#FECACA"/>
+  <text x="1007" y="1018" text-anchor="middle" font-size="12" font-weight="600" fill="#B91C1C">母组件缺陷 → 回退 03 换备选组件并自动扣健康分</text>
+
+  <!-- Arrows Zone 3 -> Zone 4 -->
+  <path d="M1248 760 L1298 760" class="flow-emerald"/>
+  <text x="1273" y="751" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">秒级预览</text>
+
+  <path d="M1248 886 L1298 886" class="flow-teal"/>
+  <text x="1273" y="877" text-anchor="middle" font-size="11" font-weight="700" fill="#0D9488">验证放行</text>
+
+  <!-- ================= ZONE 4: DELIVERY & FEEDBACK LOOP (y=660..1056) ================= -->
+  <rect x="1300" y="660" width="548" height="396" rx="22" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="1322" y="692" class="sec-title">ZONE 4 · 多形态交付与持续反馈</text>
+  <text x="1634" y="692" class="sec-sub">DELIVER · INTEGRATE · LEARN</text>
+
+  <!-- Card 1: Instant Preview -->
+  <rect x="1320" y="712" width="508" height="96" rx="14" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <rect x="1334" y="724" width="118" height="22" rx="11" fill="#6D28D9"/>
+  <text x="1393" y="739" text-anchor="middle" class="badge-text" fill="#FFFFFF">即时隔离预览</text>
+  <text x="1464" y="740" font-size="12" font-weight="700" fill="#6D28D9">Tier 1 通过即渲染 · 异步热更 Tier 2 精修</text>
+  <text x="1334" y="769" class="card-body">独立沙箱子域运行，支持多视口切换、性能体检查看</text>
+  <text x="1334" y="791" font-size="12.5" font-weight="600" fill="#B45309">画布点选节点 / 对话指令 → 右侧回路进入 UI IR 快路径微调</text>
+
+  <!-- Card 2: Dual-Level Production Delivery -->
+  <rect x="1320" y="822" width="508" height="122" rx="14" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <rect x="1334" y="834" width="146" height="22" rx="11" fill="#059669"/>
+  <text x="1407" y="849" text-anchor="middle" class="badge-text" fill="#FFFFFF">双级权限生产交付</text>
+  <text x="1492" y="850" font-size="12" font-weight="700" fill="#047857">Tier 2 深门禁通过后放行</text>
+  <text x="1334" y="879" font-size="12.5" font-weight="600" fill="#065F46">Level 1 默认：HMAC 签名运行产物（严格零母源码）</text>
+  <text x="1334" y="901" class="card-body">Level 2 白名单：脱敏特化源码 + Token + 依赖 + 体检报告 + 许可清单</text>
+  <text x="1334" y="925" font-size="12" font-weight="700" fill="#0F766E">宿主接入形态：Web 导出 · CLI 安装 · MCP 写入 · Git Diff / PR</text>
+
+  <!-- Card 3: Feedback & Asset Graduation -->
+  <rect x="1320" y="958" width="508" height="80" rx="14" fill="#FFF7ED" stroke="#FDBA74"/>
+  <rect x="1334" y="970" width="146" height="22" rx="11" fill="#EA580C"/>
+  <text x="1407" y="985" text-anchor="middle" class="badge-text" fill="#FFFFFF">反馈与资产晋升闭环</text>
+  <text x="1334" y="1008" class="card-body">用户评分 + 真实性能指标 → 更新资产质量分、性能画像、排序与技能</text>
+  <text x="1334" y="1028" font-size="12" font-weight="600" fill="#C2410C">高分按需新造组件 → 脱敏泛化/单测/合规审核后晋升入库</text>
+
+  <!-- ================= ONLINE / OFFLINE SEPARATOR (y=1078) ================= -->
+  <line x1="84" y1="1078" x2="1848" y2="1078" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <rect x="596" y="1065" width="740" height="26" rx="13" fill="#E2E8F0" stroke="#94A3B8"/>
+  <text x="966" y="1082" text-anchor="middle" font-size="12" font-weight="800" fill="#334155">▲ 在线生成、隔离验证与交付面（Online Runtime）   |   ▼ 离线资产运营、标准化供给与评测面（Offline Asset Ops）</text>
+
+  <!-- Arrows Zone 4 -> Zone 5 (Feedback & Badcase) -->
+  <path d="M1420 1056 L1420 1098" class="flow-amber"/>
+  <rect x="1352" y="1067" width="136" height="20" rx="10" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text x="1420" y="1081" text-anchor="middle" font-size="10.5" font-weight="700" fill="#C2410C">评分反哺与新组件晋升</text>
+
+  <path d="M1682 1056 L1682 1098" class="flow-blue"/>
+  <rect x="1622" y="1067" width="120" height="20" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="1682" y="1081" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">Badcase 沉淀评测</text>
+
+  <!-- ================= ZONE 5: OFFLINE ASSET OPS & GOLDEN EVAL (y=1100..1484) ================= -->
+  <rect x="84" y="1100" width="1764" height="384" rx="22" fill="url(#zone5Grad)" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="106" y="1132" class="sec-title">ZONE 5 · 离线资产运营、标准化供给与黄金评测面</text>
+  <text x="564" y="1132" class="sec-sub">OFFLINE ASSET OPS · NORMALIZATION · DUAL-PLANE VAULT · GOLDEN EVAL</text>
+
+  <!-- Left Col: Offline Ingestion & Normalization Gate (x=104..396) -->
+  <rect x="104" y="1148" width="292" height="318" rx="16" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="122" y="1175" font-size="15.5" font-weight="800" fill="#0F172A">离线准入与标准化闸门</text>
+  <text x="122" y="1194" font-size="11.5" font-weight="600" fill="#64748B">先清洗、验许可、测性能，再入库</text>
+
+  <rect x="122" y="1208" width="256" height="34" rx="9" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="250" y="1230" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">01 上游开源 / 自研 / 晋升资产同步</text>
+  <path d="M250 1242 L250 1254" class="flow-slate"/>
+
+  <rect x="122" y="1256" width="256" height="34" rx="9" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="250" y="1278" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">02 AST 解析 + 许可证合规核查</text>
+  <path d="M250 1290 L250 1302" class="flow-slate"/>
+
+  <rect x="122" y="1304" width="256" height="34" rx="9" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="250" y="1326" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">03 沙箱预编译 + 实测性能画像</text>
+  <path d="M250 1338 L250 1350" class="flow-slate"/>
+
+  <rect x="122" y="1352" width="256" height="34" rx="9" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="250" y="1374" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">04 语义 Token 映射与兼容声明</text>
+
+  <rect x="122" y="1402" width="124" height="48" rx="10" fill="#EEF2FF" stroke="#818CF8"/>
+  <text x="184" y="1423" text-anchor="middle" font-size="12" font-weight="800" fill="#4338CA">Tier 1 规范资产</text>
+  <text x="184" y="1441" text-anchor="middle" font-size="11" fill="#4F46E5">优先直接自动融合</text>
+
+  <rect x="254" y="1402" width="124" height="48" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="316" y="1423" text-anchor="middle" font-size="12" font-weight="800" fill="#475569">Tier 2 参考资产</text>
+  <text x="316" y="1441" text-anchor="middle" font-size="11" fill="#64748B">长尾灵感/离线改写</text>
+
+  <!-- Arrow Ingestion -> Asset Catalog -->
+  <path d="M396 1235 L418 1235" class="flow-slate"/>
+
+  <!-- Middle 4 Asset Cards (x=420..1516, w=1096) -->
+  <!-- Asset 1 -->
+  <rect x="420" y="1148" width="262" height="166" rx="15" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="444" cy="1173" r="9" fill="#4F46E5"/>
+  <text x="462" y="1179" font-size="15.5" font-weight="700" fill="#0F172A">高质量组件资产库</text>
+  <text x="436" y="1208" class="card-body">Tier 1/2 组件、区块与完整模式</text>
+  <text x="436" y="1230" class="card-body">Props、Slots、状态与依赖闭包</text>
+  <text x="436" y="1252" class="card-body">兼容矩阵与实测性能画像</text>
+  <text x="436" y="1274" class="card-body">来源、版本、许可证与质量分</text>
+  <rect x="436" y="1286" width="170" height="19" rx="9.5" fill="#EEF2FF"/>
+  <text x="521" y="1299" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4338CA">支持老化巡检与自动迁移</text>
+
+  <!-- Asset 2 -->
+  <rect x="698" y="1148" width="262" height="166" rx="15" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="722" cy="1173" r="9" fill="#0D9488"/>
+  <text x="740" y="1179" font-size="15.5" font-weight="700" fill="#0F172A">设计系统与代码基线</text>
+  <text x="714" y="1208" class="card-body">色彩、字体、间距、圆角、阴影</text>
+  <text x="714" y="1230" class="card-body">语义 Design Tokens 与动效曲线</text>
+  <text x="714" y="1252" font-size="12.5" font-weight="600" fill="#0F766E">版本化 Stack Baseline 基线</text>
+  <text x="714" y="1274" class="card-body">绑定最新框架、Lint 与性能规范</text>
+  <rect x="714" y="1286" width="176" height="19" rx="9.5" fill="#CCFBF1"/>
+  <text x="802" y="1299" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">确保前端标准保持最新最优</text>
+
+  <!-- Asset 3 -->
+  <rect x="976" y="1148" width="262" height="166" rx="15" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="1000" cy="1173" r="9" fill="#D97706"/>
+  <text x="1018" y="1179" font-size="15.5" font-weight="700" fill="#0F172A">可执行设计技能</text>
+  <text x="992" y="1208" class="card-body">布局策略、风格规则、视觉节奏</text>
+  <text x="992" y="1230" class="card-body">行业页面模式与交互细节范式</text>
+  <text x="992" y="1252" class="card-body">可工具校验，而非纯文本提示词</text>
+  <text x="992" y="1274" class="card-body">按用户反馈与评测持续调优</text>
+  <rect x="992" y="1286" width="154" height="19" rx="9.5" fill="#FEF3C7"/>
+  <text x="1069" y="1299" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B45309">把“好看”转化为约束</text>
+
+  <!-- Asset 4 -->
+  <rect x="1254" y="1148" width="262" height="166" rx="15" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="1278" cy="1173" r="9" fill="#2563EB"/>
+  <text x="1296" y="1179" font-size="15.5" font-weight="700" fill="#0F172A">视觉素材与领域内容</text>
+  <text x="1270" y="1208" class="card-body">统一风格图标集与矢量规范</text>
+  <text x="1270" y="1230" class="card-body">受控图库、品牌占位与生成配图</text>
+  <text x="1270" y="1252" class="card-body">贴合行业的真实感文案语料</text>
+  <text x="1270" y="1274" class="card-body">结构化业务 Mock 数据供给</text>
+  <rect x="1270" y="1286" width="166" height="19" rx="9.5" fill="#DBEAFE"/>
+  <text x="1353" y="1299" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">消除假文案、破图与割裂图标</text>
+
+  <!-- Bottom Dual-Plane Vault (y=1332..1466) -->
+  <rect x="420" y="1332" width="540" height="134" rx="15" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="436" y="1344" width="246" height="22" rx="11" fill="#E2E8F0"/>
+  <text x="559" y="1359" text-anchor="middle" class="badge-text" fill="#334155">PLANE A · 公共能力契约与检索索引</text>
+  <text x="436" y="1389" class="card-body">中英双语混合索引 · 脱敏语义 · Props · 兼容标签 · 实测性能画像 · 质量分</text>
+  <text x="436" y="1412" class="card-body">强制防拖库风控（频控 · 禁通配符 · 每小时唯一暴露上限 · 零源码字段）</text>
+  <text x="436" y="1444" font-size="12" font-weight="700" fill="#4F46E5">← 经左侧供给总线直供 Plane A 规划与检索域（02 / 03）</text>
+
+  <rect x="976" y="1332" width="540" height="134" rx="15" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="992" y="1344" width="246" height="22" rx="11" fill="#EDE9FE"/>
+  <text x="1115" y="1359" text-anchor="middle" class="badge-text" fill="#6D28D9">PLANE B · 受控云端私密资产金库</text>
+  <text x="992" y="1389" class="card-body">母组件完整源码 · 传递性内部依赖闭包 · 扩展指南与安全不变量</text>
+  <text x="992" y="1412" class="card-body">物理隔离存储，仅云端受控合成环境内网读取，绝不向客户端明文下发</text>
+  <text x="992" y="1444" font-size="12" font-weight="700" fill="#7C3AED">← 经左侧供给总线直供 Plane B 兼容与合成域（04 / 05）</text>
+
+  <!-- Right Col: Offline Golden UIUX Eval Suite (x=1536..1828) -->
+  <rect x="1536" y="1148" width="292" height="318" rx="16" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="1556" y="1175" font-size="15.5" font-weight="800" fill="#1E3A8A">离线黄金评测集</text>
+  <rect x="1556" y="1186" width="166" height="20" rx="10" fill="#DBEAFE"/>
+  <text x="1639" y="1200" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">GOLDEN UIUX EVAL SUITE</text>
+
+  <rect x="1554" y="1218" width="256" height="66" rx="11" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="1568" y="1240" font-size="13" font-weight="700" fill="#1E40AF">多行业典型场景基准</text>
+  <text x="1568" y="1260" class="card-body">覆盖 SaaS 看板、营销落地页、</text>
+  <text x="1568" y="1276" class="card-body">移动端表单、AI 对话与数据流</text>
+
+  <rect x="1554" y="1296" width="256" height="66" rx="11" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="1568" y="1318" font-size="13" font-weight="700" fill="#1E40AF">变更前自动化回归</text>
+  <text x="1568" y="1338" class="card-body">升级设计技能、检索排序、代码</text>
+  <text x="1568" y="1354" class="card-body">基线或模型路由前强制跑回归</text>
+
+  <rect x="1554" y="1374" width="256" height="74" rx="11" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="1568" y="1396" font-size="13" font-weight="700" fill="#1E40AF">防静默质量退化</text>
+  <text x="1568" y="1416" class="card-body">对比视觉美感、交互通过率与</text>
+  <text x="1568" y="1434" class="card-body">LCP/INP 指标，达标方可发布</text>
+
+  <!-- Arrow Golden Eval -> Asset/Skill Cards -->
+  <path d="M1536 1235 L1518 1235" class="flow-blue"/>
+
+  <!-- ================= SIDE BUSES (100% COLLISION-FREE LOOPS) ================= -->
+  <!-- LEFT BUS: Dual-Plane Asset Supply (Zone 5 -> Zone 2) -->
+  <path d="M84 1398 L40 1398 L40 400 L82 400" class="flow-purple-dash"/>
+  <rect x="26" y="672" width="28" height="456" rx="14" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text x="40" y="900" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="700" fill="#6D28D9" transform="rotate(-90 40 900)">双平面持续供给：Plane A 契约/画像 · Plane B 源码 · 技能 · 基线 · 素材</text>
+
+  <!-- RIGHT BUS: Iterative Multi-Turn Polish Loop (Zone 4 Preview -> Zone 2 UI IR Fast Path) -->
+  <path d="M1848 760 L1884 760 L1884 522 L1850 522" class="flow-amber"/>
+  <rect x="1870" y="544" width="28" height="196" rx="14" fill="#FFFBEB" stroke="#F59E0B"/>
+  <text x="1884" y="642" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="700" fill="#B45309" transform="rotate(90 1884 642)">多轮微调 → UI IR 快路径</text>
+
+  <!-- ================= FOOTER PRINCIPLES (y=1502..1542) ================= -->
+  <g font-size="13" font-weight="700" fill="#334155">
+    <rect x="85" y="1502" width="282" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="226" y="1526" text-anchor="middle">先复用，再兼容组合，按需创造</text>
+
+    <rect x="381" y="1502" width="282" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="522" y="1526" text-anchor="middle">UI IR 驱动多轮秒级微调</text>
+
+    <rect x="677" y="1502" width="282" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="818" y="1526" text-anchor="middle">性能预算前置，实测反哺画像</text>
+
+    <rect x="973" y="1502" width="282" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="1114" y="1526" text-anchor="middle">快门禁预览 + 视觉自审深精修</text>
+
+    <rect x="1269" y="1502" width="282" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="1410" y="1526" text-anchor="middle">双平面 + 隔离沙箱防泄露</text>
+
+    <rect x="1565" y="1502" width="282" height="38" rx="19" fill="#0F172A"/>
+    <text x="1706" y="1526" text-anchor="middle" fill="#FFFFFF">反馈沉淀 + 黄金评测进化</text>
+  </g>
+</svg>

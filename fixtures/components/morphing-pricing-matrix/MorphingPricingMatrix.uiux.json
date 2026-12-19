@@ -1,0 +1,23 @@
+{
+  "id": "morphing-pricing-matrix",
+  "displayName": "Morphing Pricing Matrix / 动态定价方案矩阵",
+  "version": "1.0.0",
+  "tier": "block",
+  "category": "commerce-pricing",
+  "summary": "支持按月/按年计费周期平滑切换、推荐方案光晕聚焦与弹性数值过渡的高转化 SaaS 定价矩阵组件。",
+  "useCases": [
+    "SaaS 官网多档位订阅定价页",
+    "AI 算力套餐与企业版方案对比"
+  ],
+  "antiPatterns": [
+    "避免单行塞入超过 4 个定价档位导致阅读负担"
+  ],
+  "visualTags": ["pricing-cards", "glow-highlight", "segmented-toggle", "conversion"],
+  "interactionPrimitives": ["billing-cycle-morph", "fluid-motion", "tier-focus"],
+  "provenance": {
+    "originType": "open-source-curated",
+    "sourceRepo": "curated-pricing-blocks",
+    "license": "MIT"
+  },
+  "qualityScore": 92
+}

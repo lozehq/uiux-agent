@@ -1,0 +1,24 @@
+{
+  "id": "kinetic-command-palette",
+  "displayName": "Kinetic Command Palette / 快捷键命令面板",
+  "version": "1.1.0",
+  "tier": "composite",
+  "category": "navigation-command",
+  "summary": "支持 Cmd/Ctrl+K 全局呼出、即时模糊筛选、键盘上下方向键巡航与分组快捷键提示的高响应命令面板，适合 IDE、AI 工作台与高效率 SaaS 应用。",
+  "useCases": [
+    "AI Studio / 开发者控制台全局快速指令入口",
+    "复杂多页面 SaaS 的全局搜索与快捷跳转",
+    "键盘优先的工作流动作触发器"
+  ],
+  "antiPatterns": [
+    "不要在内容型营销落地页强制劫持所有键盘事件"
+  ],
+  "visualTags": ["command-k", "floating-modal", "high-contrast", "productivity"],
+  "interactionPrimitives": ["keyboard-navigation", "instant-filter", "accessible-aria", "spring-backdrop"],
+  "provenance": {
+    "originType": "open-source-curated",
+    "sourceRepo": "curated-cmdk-kinetic",
+    "license": "MIT"
+  },
+  "qualityScore": 94
+}

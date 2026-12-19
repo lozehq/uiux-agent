@@ -1,0 +1,40 @@
+{
+  "id": "spotlight-bento",
+  "displayName": "Spotlight Bento Grid / 聚光灯便当网格",
+  "version": "1.2.0",
+  "tier": "block",
+  "category": "feature-showcase",
+  "summary": "带鼠标指针追踪径向聚光灯效果的非对称 Bento 网格布局，支持键盘焦点激活与玻璃拟态/悬浮态切换，适合产品特性矩阵与 AI 能力展示。",
+  "useCases": [
+    "SaaS 产品核心特性 Bento 网格展示",
+    "AI 能力矩阵与多维度指标卡片编排",
+    "作品集/案例集的鼠标跟随微光交互墙"
+  ],
+  "antiPatterns": [
+    "不要用于超过 12 项的大规模数据表格展示",
+    "在移动端关闭依赖 hover 的关键信息隐藏"
+  ],
+  "visualTags": ["bento-grid", "glassmorphism", "radial-spotlight", "dark-luxury"],
+  "interactionPrimitives": ["pointer-tracking", "radial-glow", "keyboard-navigation", "fluid-motion"],
+  "customizableDimensions": [
+    {
+      "key": "variant",
+      "label": "Surface Treatment",
+      "type": "variant",
+      "options": ["glass", "elevated", "wireframe"],
+      "description": "Switch between frosted glass, solid elevated card, or crisp hairline wireframe."
+    },
+    {
+      "key": "spotlightRadius",
+      "label": "Spotlight Radius",
+      "type": "interaction",
+      "description": "Controls cursor radial light falloff radius in pixels."
+    }
+  ],
+  "provenance": {
+    "originType": "open-source-curated",
+    "sourceRepo": "curated-magic-bento",
+    "license": "MIT"
+  },
+  "qualityScore": 95
+}

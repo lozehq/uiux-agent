@@ -1,0 +1,27 @@
+{
+  "name": "@uiux-agent/server",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/lozehq/uiux-agent.git", "directory": "packages/server" },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.0",
+    "@uiux-agent/composer": "workspace:*",
+    "@uiux-agent/core": "workspace:*",
+    "@uiux-agent/schema": "workspace:*",
+    "hono": "^4.13.0",
+    "zod": "^4.0.0"
+  }
+}

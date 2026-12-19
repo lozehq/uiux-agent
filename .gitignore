@@ -1,0 +1,36 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+
+# Runtime databases, vaults & generated artifacts
+data/
+style-library/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.tar.gz
+*.sha256
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# Local agent/IDE/debug scratch directories
+.ade/
+.bridge-history/
+.bridge-transactions/
+.chunkhound/
+.daex/
+.playwright-mcp/
+.report-tmp/
+测试/
+docs/reports/
+docs/research/

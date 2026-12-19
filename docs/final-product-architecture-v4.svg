@@ -1,0 +1,452 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1380" viewBox="0 0 1920 1380" role="img" aria-labelledby="title desc">
+  <title id="title">UIUX Cloud Platform · 严格四层极简施工架构 V4</title>
+  <desc id="desc">严格遵循单一职责（SRP）、KISS、YAGNI、适度 DRY 与四层分层架构优化的 UIUX Cloud Platform V4 施工架构图：包含左轨共享契约层 @uiux-agent/schema、Layer 1 接入层、Layer 2 接口网关层、Layer 3 并列高内聚业务层、Layer 4 在线数据访问层，以及与在线流量物理隔离的离线资产准入/评测/调试面。</desc>
+  <defs>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="layer2Grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <linearGradient id="layer3Grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFF"/>
+      <stop offset="100%" stop-color="#FAF5FF"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="126%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#059669"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/>
+    </marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Inter, sans-serif; }
+      .mono { font-family: "Cascadia Code", "JetBrains Mono", Consolas, "Microsoft YaHei", monospace; }
+      .sec-title { font-size: 17.5px; font-weight: 800; fill: #0F172A; }
+      .sec-sub { font-size: 11.5px; font-weight: 600; fill: #64748B; }
+      .card-title { font-size: 14.5px; font-weight: 800; fill: #0F172A; }
+      .card-body { font-size: 11.8px; font-weight: 400; fill: #475569; }
+      .chip-title { font-size: 12.5px; font-weight: 700; fill: #1E293B; }
+      .chip-sub { font-size: 11px; font-weight: 500; fill: #64748B; }
+      .api-line { font-size: 11.2px; font-weight: 700; fill: #1E293B; }
+      .badge-text { font-size: 11px; font-weight: 700; }
+      .pkg-tag { font-size: 10.5px; font-weight: 600; fill: #475569; }
+      .flow-blue { stroke: #2563EB; stroke-width: 2.1; fill: none; marker-end: url(#arrowBlue); }
+      .flow-indigo { stroke: #4F46E5; stroke-width: 2.1; fill: none; marker-end: url(#arrowIndigo); }
+      .flow-purple-dash { stroke: #7C3AED; stroke-width: 2.1; stroke-dasharray: 6 4; fill: none; marker-end: url(#arrowPurple); }
+      .flow-emerald { stroke: #059669; stroke-width: 2.1; fill: none; marker-end: url(#arrowEmerald); }
+      .flow-teal { stroke: #0D9488; stroke-width: 2.1; fill: none; marker-end: url(#arrowTeal); }
+      .flow-amber { stroke: #D97706; stroke-width: 2.1; fill: none; marker-end: url(#arrowAmber); }
+      .flow-slate { stroke: #475569; stroke-width: 2; fill: none; marker-end: url(#arrowSlate); }
+    </style>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect width="1920" height="1380" fill="#F4F7FB"/>
+  <circle cx="1870" cy="30" r="180" fill="#DBEAFE" opacity="0.45"/>
+  <circle cx="48" cy="1330" r="170" fill="#E0E7FF" opacity="0.4"/>
+
+  <!-- ================= HEADER BANNER (y=20..104) ================= -->
+  <rect x="24" y="20" width="1868" height="84" rx="18" fill="url(#headerGrad)" filter="url(#cardShadow)"/>
+  <text x="52" y="54" font-size="24" font-weight="800" fill="#FFFFFF">UIUX Cloud Platform · 严格四层极简施工架构 V4</text>
+  <text x="52" y="82" font-size="13" fill="#CBD5E1">遵循 SRP · KISS · YAGNI · 适度 DRY · 严格相邻层交互（0 跨层跳线） · 语义错误码秒级指路</text>
+
+  <!-- Visual Legend Box -->
+  <rect x="1140" y="35" width="728" height="54" rx="14" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.25"/>
+  <rect x="1154" y="48" width="218" height="28" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="1263" y="66" text-anchor="middle" class="badge-text" fill="#1E3A8A">实线 · Phase 1 MVP（先做）</text>
+
+  <rect x="1386" y="48" width="234" height="28" rx="14" fill="#F8FAFC" fill-opacity="0.94" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <text x="1503" y="66" text-anchor="middle" class="badge-text" fill="#475569">虚线 [Later] · 后续扩展（YAGNI）</text>
+
+  <rect x="1634" y="48" width="220" height="28" rx="14" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+  <text x="1744" y="66" text-anchor="middle" class="badge-text" fill="#B91C1C">安全红线 · 0 母源码泄露</text>
+
+  <!-- ================= LEFT VERTICAL RAIL: SHARED SCHEMA CONTRACT (x=24..74) ================= -->
+  <rect x="24" y="122" width="50" height="1222" rx="16" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="30" y="134" width="38" height="24" rx="8" fill="#4F46E5"/>
+  <text x="49" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">契约</text>
+  <text x="49" y="742" text-anchor="middle" font-size="13" font-weight="800" fill="#3730A3" transform="rotate(-90 49 742)">@uiux-agent/schema  ·  面向接口共享契约层（Zod Schema · 统一 DiagnosticEnvelope 错误信封 · Repository 接口 · 零运行时依赖）</text>
+
+  <!-- ================= LAYER 1: CLIENT & THIN SDK (y=122..258) ================= -->
+  <rect x="92" y="122" width="1800" height="136" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" filter="url(#cardShadow)"/>
+  <text x="116" y="150" class="sec-title">LAYER 1 · 接入层（不可信客户端）</text>
+  <text x="434" y="150" class="sec-sub">packages/sdk  ·  仅依赖 @uiux-agent/schema  ·  不持有业务编排与源码</text>
+  <rect x="1464" y="133" width="404" height="24" rx="12" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="1666" y="149" text-anchor="middle" class="badge-text" fill="#B91C1C">安全红线：客户端本地 0 母源码，仅传输意图与宿主栈摘要</text>
+
+  <!-- L1 Cards (4 x 426px, gap 16px) -->
+  <rect x="116" y="168" width="426" height="76" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="132" y="191" class="card-title">任意外部调用方</text>
+  <text x="132" y="212" class="card-body">Claude Code · Cursor · Codex · OpenAI / LangGraph</text>
+  <text x="132" y="232" class="chip-sub">业务 Web 应用与内部低代码平台（统一走公开接口）</text>
+
+  <rect x="558" y="168" width="426" height="76" rx="12" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="574" y="191" class="card-title" fill="#312E81">薄 TypeScript SDK + REST / SSE</text>
+  <text x="574" y="212" class="card-body">UiuxCloudClient：会话管理 · 自动注入 Idempotency-Key</text>
+  <text x="574" y="232" class="chip-sub">透传结构化 UiuxApiError（带 traceId 与 ownerModule）</text>
+
+  <rect x="1000" y="168" width="426" height="76" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="1016" y="191" class="card-title">轻量宿主上下文采集器</text>
+  <text x="1016" y="212" class="card-body">仅提取 package.json / Tailwind / 设计规范摘要</text>
+  <text x="1016" y="232" class="chip-sub">确保云端合成产物匹配宿主 React / Tailwind 版本约束</text>
+
+  <rect x="1442" y="168" width="426" height="76" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="1458" y="191" class="card-title" fill="#475569">扩展协议与自研 Agent 预留</text>
+  <rect x="1786" y="176" width="68" height="20" rx="10" fill="#FEF3C7" stroke="#FCD34D"/>
+  <text x="1820" y="190" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">Later</text>
+  <text x="1458" y="212" class="card-body">MCP / Anthropic / OpenAI Tool Adapters · Python SDK</text>
+  <text x="1458" y="232" class="chip-sub">未来自研 Design Agent 同走公开 SDK，无私密直连后门</text>
+
+  <!-- ================= CONNECTORS L1 <-> L2 (y=258..292) ================= -->
+  <path d="M510 258 L510 290" class="flow-indigo"/>
+  <rect x="526" y="263" width="444" height="24" rx="12" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <text x="748" y="279" text-anchor="middle" class="badge-text" fill="#4338CA">HTTPS /v1/* 请求（冷启动生成 · 多轮 /patch 微调 · 验证与导出）</text>
+
+  <path d="M1420 292 L1420 260" class="flow-blue"/>
+  <rect x="1010" y="263" width="394" height="24" rx="12" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="1207" y="279" text-anchor="middle" class="badge-text" fill="#1D4ED8">SSE 进度流 · 托管预览链接 · 脱敏源码 · 诊断信封</text>
+
+  <!-- ================= LAYER 2: API GATEWAY (y=292..474) ================= -->
+  <rect x="92" y="292" width="1800" height="182" rx="18" fill="url(#layer2Grad)" stroke="#93C5FD" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="116" y="320" class="sec-title">LAYER 2 · 接口网关层（协议与安全护栏）</text>
+  <text x="488" y="320" class="sec-sub">GW · ERR_GW_* · packages/server（只管鉴权、护栏与路由，不含业务逻辑，严禁直连 DB）</text>
+  <rect x="1442" y="303" width="426" height="24" rx="12" fill="#EDE9FE" stroke="#C4B5FD"/>
+  <text x="1655" y="319" text-anchor="middle" class="badge-text" fill="#6D28D9">独立管理面 /admin/*（仅内网 Admin Key，与 /v1 物理隔离）</text>
+
+  <!-- Row 2A: Gateway Guard Strip (5 cards totaling 1752px) -->
+  <rect x="116" y="336" width="338" height="54" rx="11" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="130" y="357" class="chip-title" fill="#1E3A8A">① 鉴权与租户隔离</text>
+  <text x="130" y="377" class="chip-sub">API Key · Namespace 隔离 · 禁默认生产密钥</text>
+
+  <rect x="468" y="336" width="348" height="54" rx="11" fill="#FFFDFD" stroke="#FCA5A5" stroke-width="1.4"/>
+  <text x="482" y="357" class="chip-title" fill="#B91C1C">② 防拖库与全链路暴露上限</text>
+  <text x="482" y="377" class="chip-sub">限流 · 禁通配符 · 检索与生成路径双扣暴露额</text>
+
+  <rect x="830" y="336" width="338" height="54" rx="11" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="844" y="357" class="chip-title" fill="#1E3A8A">③ 幂等与并发锁透传</text>
+  <text x="844" y="377" class="chip-sub">Idempotency-Key · baseRevision 乐观并发校验</text>
+
+  <rect x="1182" y="336" width="342" height="54" rx="11" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="1196" y="357" class="chip-title" fill="#1E3A8A">④ 统一诊断信封封装</text>
+  <text x="1196" y="377" class="chip-sub">全链路 traceId · code · ownerModule · targetRef</text>
+
+  <rect x="1538" y="336" width="330" height="54" rx="11" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="5 3"/>
+  <text x="1552" y="357" class="chip-title" fill="#475569">⑤ 商业化与回调扩展</text>
+  <rect x="1792" y="343" width="64" height="19" rx="9.5" fill="#FEF3C7" stroke="#FCD34D"/>
+  <text x="1824" y="356" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">Later</text>
+  <text x="1552" y="377" class="chip-sub">OAuth / RBAC · 计量计费 · Webhook 通知</text>
+
+  <!-- Row 2B: Public /v1/* Route Dispatch Boxes (1:1 aligned with Layer 3 columns) -->
+  <rect x="116" y="402" width="248" height="56" rx="11" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="130" y="423" class="api-line mono">POST /v1/sessions · /patch</text>
+  <text x="130" y="444" class="api-line mono" fill="#64748B">GET  /v1/jobs/:id/events</text>
+
+  <rect x="378" y="402" width="242" height="56" rx="11" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.3"/>
+  <text x="392" y="423" class="api-line mono">GET  /v1/taxonomy · /tokens</text>
+  <text x="392" y="444" class="api-line mono" fill="#64748B">POST /v1/capabilities/search</text>
+
+  <rect x="634" y="402" width="464" height="56" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.3"/>
+  <text x="650" y="423" class="api-line mono">POST /v1/sessions/:id/generate</text>
+  <text x="650" y="444" class="chip-sub">冷启动页面生成入口：触发 Plane A 规划 → Plane B 兼容求解与合成</text>
+
+  <rect x="1112" y="402" width="258" height="56" rx="11" fill="#FFFFFF" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1126" y="423" class="api-line mono">POST /v1/sessions/:id/verify</text>
+  <text x="1126" y="444" class="api-line mono" fill="#64748B">GET  .../quality-report</text>
+
+  <rect x="1384" y="402" width="235" height="56" rx="11" fill="#FFFFFF" stroke="#2DD4BF" stroke-width="1.3"/>
+  <text x="1398" y="423" class="api-line mono">GET  /v1/previews/:id</text>
+  <text x="1398" y="444" class="chip-sub">短时效 HMAC 票据访问</text>
+
+  <rect x="1633" y="402" width="235" height="56" rx="11" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="1647" y="423" class="api-line mono">POST /v1/sessions/:id/export</text>
+  <text x="1647" y="444" class="chip-sub">受控白名单 AST 源码导出</text>
+
+  <!-- ================= CONNECTORS L2 -> L3 (6 straight vertical lines, 0 crossings) ================= -->
+  <path d="M240 474 L240 504" class="flow-amber"/>
+  <path d="M499 474 L499 504" class="flow-indigo"/>
+  <path d="M866 474 L866 504" class="flow-purple-dash"/>
+  <path d="M1241 474 L1241 504" class="flow-emerald"/>
+  <path d="M1501 474 L1501 504" class="flow-teal"/>
+  <path d="M1750 474 L1750 504" class="flow-blue"/>
+
+  <!-- ================= LAYER 3: DOMAIN SERVICES (y=506..850) ================= -->
+  <rect x="92" y="506" width="1800" height="344" rx="18" fill="url(#layer3Grad)" stroke="#C7D2FE" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="116" y="534" class="sec-title">LAYER 3 · 核心业务层（按 SRP 并列拆分，面向 Schema 接口协作）</text>
+  <text x="692" y="534" class="sec-sub">每个服务仅有一个修改原因与唯一错误码前缀</text>
+  <rect x="1436" y="517" width="432" height="24" rx="12" fill="#EEF2FF" stroke="#A5B4FC"/>
+  <text x="1652" y="533" text-anchor="middle" class="badge-text" fill="#4338CA">相邻层约束：仅承接网关调用，仅通过 Layer 4 Repository 读写数据</text>
+
+  <!-- Card 1: IR (Session & UI IR) -->
+  <rect x="116" y="552" width="248" height="226" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="130" y="564" width="128" height="22" rx="11" fill="#FEF3C7"/>
+  <text x="194" y="579" text-anchor="middle" class="badge-text" fill="#92400E">IR · ERR_IR_*</text>
+  <text x="130" y="610" class="card-title">会话与 UI IR 服务</text>
+  <text x="130" y="636" class="card-body">• 管理 Session 生命周期</text>
+  <text x="130" y="658" class="card-body">• 持久化 Page Graph 节点树</text>
+  <text x="130" y="680" class="card-body">• baseRevision 乐观锁防覆盖</text>
+  <text x="130" y="702" class="card-body">• /patch 局部变更与 SSE 状态</text>
+  <rect x="130" y="742" width="220" height="24" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="240" y="758" text-anchor="middle" class="pkg-tag mono">packages/core (session)</text>
+
+  <!-- Card 2: DISC (Plane A Discovery) -->
+  <rect x="378" y="552" width="242" height="226" rx="14" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="392" y="564" width="150" height="22" rx="11" fill="#EEF2FF"/>
+  <text x="467" y="579" text-anchor="middle" class="badge-text" fill="#4338CA">DISC · ERR_DISC_*</text>
+  <text x="392" y="610" class="card-title">能力发现服务</text>
+  <text x="392" y="636" class="card-body">• Plane A 只读检索与排序</text>
+  <text x="392" y="658" class="card-body">• Taxonomy 与 Tokens 查询</text>
+  <text x="392" y="680" class="card-body">• 宿主栈兼容画像校验</text>
+  <text x="392" y="702" class="card-body" fill="#B91C1C" font-weight="600">• 红线：0 母源码字段可见</text>
+  <rect x="392" y="742" width="214" height="24" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="499" y="758" text-anchor="middle" class="pkg-tag mono">packages/core (retriever)</text>
+
+  <!-- Card 3: PLAN + SYNTH (Dual-Plane Synthesis Engine) -->
+  <rect x="634" y="552" width="464" height="226" rx="14" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="650" y="579" class="card-title" fill="#4C1D95">双平面合成引擎</text>
+  <rect x="850" y="562" width="234" height="22" rx="11" fill="#F5F3FF" stroke="#DDD6FE"/>
+  <text x="967" y="577" text-anchor="middle" class="badge-text" fill="#6D28D9">虚线物理隔离 Plane A 与 Plane B</text>
+
+  <!-- Inner Plane A Box -->
+  <rect x="648" y="594" width="206" height="138" rx="11" fill="#F8FAFF" stroke="#6366F1" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <rect x="658" y="604" width="144" height="20" rx="10" fill="#EEF2FF"/>
+  <text x="730" y="618" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4338CA">PLAN · ERR_PLAN_*</text>
+  <text x="658" y="644" font-size="13" font-weight="800" fill="#1E1B4B">Plane A 规划（0 源码）</text>
+  <text x="658" y="668" class="card-body">• 意图抽取与体验蓝图</text>
+  <text x="658" y="690" class="card-body">• 检索与资产 ID 选型</text>
+  <text x="658" y="712" class="card-body">• 复用 / 扩展 / 新造路由</text>
+
+  <!-- Arrow Plane A -> Plane B -->
+  <path d="M854 663 L876 663" class="flow-purple-dash"/>
+
+  <!-- Inner Plane B Box -->
+  <rect x="878" y="594" width="206" height="138" rx="11" fill="#FAF5FF" stroke="#7C3AED" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <rect x="888" y="604" width="160" height="20" rx="10" fill="#EDE9FE"/>
+  <text x="968" y="618" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6D28D9">SYNTH · ERR_SYNTH_*</text>
+  <text x="888" y="644" font-size="13" font-weight="800" fill="#4C1D95">Plane B 私密合成</text>
+  <text x="888" y="668" class="card-body">• 兼容契约求解防混库</text>
+  <text x="888" y="690" class="card-body">• 内网读金库依赖闭包</text>
+  <text x="888" y="712" class="card-body">• 按栈基线生成工程代码</text>
+
+  <rect x="648" y="742" width="436" height="24" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="866" y="758" text-anchor="middle" class="pkg-tag mono">packages/composer (plane-a / plane-b)</text>
+
+  <!-- Card 4: GATE (Isolated Sandbox & Gates) -->
+  <rect x="1112" y="552" width="258" height="226" rx="14" fill="#FFFFFF" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="1126" y="564" width="158" height="22" rx="11" fill="#ECFDF5"/>
+  <text x="1205" y="579" text-anchor="middle" class="badge-text" fill="#047857">GATE · ERR_GATE_*</text>
+  <text x="1126" y="610" class="card-title">隔离沙箱门禁服务</text>
+  <text x="1126" y="635" class="card-body">• G1 虚拟 FS + 依赖白名单编译</text>
+  <text x="1126" y="657" class="card-body">• G2 静态安全 / Token / 泄露扫</text>
+  <!-- Inner Later Sub-box -->
+  <rect x="1126" y="670" width="230" height="62" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="5 3"/>
+  <text x="1138" y="690" font-size="11.5" font-weight="700" fill="#475569">Tier 2 深度质量门禁</text>
+  <rect x="1294" y="677" width="52" height="17" rx="8.5" fill="#FEF3C7" stroke="#FCD34D"/>
+  <text x="1320" y="689" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400E">Later</text>
+  <text x="1138" y="709" class="chip-sub">G3~G5：无头浏览器 · VLM 视觉</text>
+  <text x="1138" y="724" class="chip-sub">交互 / A11y / 真实性能实测</text>
+
+  <rect x="1126" y="742" width="230" height="24" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="1241" y="758" text-anchor="middle" class="pkg-tag mono">composer → sandbox</text>
+
+  <!-- Card 5: PREV (Hosted Preview Service, split from old M7) -->
+  <rect x="1384" y="552" width="235" height="226" rx="14" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.5"/>
+  <rect x="1398" y="564" width="154" height="22" rx="11" fill="#F0FDFA"/>
+  <text x="1475" y="579" text-anchor="middle" class="badge-text" fill="#0F766E">PREV · ERR_PREV_*</text>
+  <text x="1398" y="610" class="card-title">托管预览服务</text>
+  <text x="1398" y="636" class="card-body">• 专职只读 Level-1 预览</text>
+  <text x="1398" y="658" class="card-body">• 签发短时效 HMAC 票据</text>
+  <text x="1398" y="680" class="card-body">• 严格 CSP 与独立子域隔离</text>
+  <text x="1398" y="702" class="card-body" fill="#B91C1C" font-weight="600">• 禁混用 scripts+same-origin</text>
+  <rect x="1398" y="742" width="207" height="24" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="1501" y="758" text-anchor="middle" class="pkg-tag mono">packages/server (preview)</text>
+
+  <!-- Card 6: EXP (AST Sanitized Export Service, split from old M7) -->
+  <rect x="1633" y="552" width="235" height="226" rx="14" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.5"/>
+  <rect x="1647" y="564" width="144" height="22" rx="11" fill="#EFF6FF"/>
+  <text x="1719" y="579" text-anchor="middle" class="badge-text" fill="#1D4ED8">EXP · ERR_EXP_*</text>
+  <text x="1647" y="610" class="card-title">脱敏导出服务</text>
+  <text x="1647" y="636" class="card-body">• 专职 Level-2 源码交付</text>
+  <text x="1647" y="658" class="card-body">• 校验租户导出白名单权限</text>
+  <text x="1647" y="680" class="card-body">• AST 级清洗金库元信息</text>
+  <text x="1647" y="702" class="card-body" fill="#B91C1C" font-weight="600">• 残留扫描未过直接阻断</text>
+  <rect x="1647" y="742" width="207" height="24" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="1750" y="758" text-anchor="middle" class="pkg-tag mono">packages/server (export)</text>
+
+  <!-- Same-Layer Collaboration & Targeted Backtrack Bar (DRY: single place) -->
+  <rect x="116" y="792" width="1752" height="44" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.3"/>
+  <rect x="128" y="802" width="166" height="24" rx="12" fill="#FEF3C7"/>
+  <text x="211" y="818" text-anchor="middle" class="badge-text" fill="#92400E">层内协作与定向回退</text>
+  <text x="310" y="818" font-size="12" font-weight="700" fill="#78350F">主链路：IR（会话/节点）→ PLAN（规划）→ SYNTH（合成）→ GATE（校验）→ 落盘预览产物</text>
+  <rect x="1126" y="800" width="730" height="28" rx="14" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="1491" y="818" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B91C1C">门禁失败定向回退（≤3 轮）：编译/安全错 → SYNTH · 选型/结构错 → PLAN · 超限返回 DiagnosticEnvelope</text>
+
+  <!-- ================= CONNECTORS L3 <-> L4 (7 straight vertical lines, 0 crossings) ================= -->
+  <path d="M240 850 L240 882" class="flow-amber"/>
+  <path d="M499 850 L499 882" class="flow-indigo"/>
+  <path d="M751 850 L751 882" class="flow-indigo"/>
+  <path d="M981 850 L981 882" class="flow-purple-dash"/>
+  <path d="M1241 850 L1241 882" class="flow-emerald"/>
+  <path d="M1501 850 L1501 882" class="flow-teal"/>
+  <path d="M1750 850 L1750 882" class="flow-blue"/>
+
+  <!-- ================= LAYER 4: ONLINE DATA ACCESS LAYER (y=884..1034) ================= -->
+  <rect x="92" y="884" width="1800" height="150" rx="18" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="116" y="912" class="sec-title">LAYER 4 · 在线数据访问层（Repository 接口封装）</text>
+  <text x="568" y="912" class="sec-sub">DATA · ERR_DATA_* · packages/core (store) · 仅响应 Layer 3 调用</text>
+  <rect x="1484" y="895" width="384" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="1676" y="911" text-anchor="middle" class="badge-text" fill="#475569">面向 Repository 接口：底层 SQLite 后续可平滑切换 PG</text>
+
+  <!-- Repo 1: Session / UI IR Store (aligned under IR) -->
+  <rect x="116" y="928" width="248" height="90" rx="12" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.3"/>
+  <text x="132" y="952" class="card-title" fill="#78350F">Session / UI IR 库</text>
+  <text x="132" y="975" class="card-body">会话状态 · Page Graph 快照</text>
+  <text x="132" y="996" class="chip-sub">Revision 历史 · 幂等键记录</text>
+
+  <!-- Repo 2: Plane A Public Index (aligned under DISC + PLAN) -->
+  <rect x="378" y="928" width="478" height="90" rx="12" fill="#F8FAFF" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="394" y="952" class="card-title" fill="#312E81">Plane A 公开能力索引（0 母源码）</text>
+  <text x="394" y="975" class="card-body">脱敏 L1 契约卡 · Taxonomy · Tokens · 兼容声明 · FTS 检索索引</text>
+  <text x="394" y="996" class="chip-sub">严格只读暴露给 DISC 与 PLAN，物理不含任何母源码正文</text>
+
+  <!-- Repo 3: Plane B Private Source Vault (aligned ONLY under SYNTH) -->
+  <rect x="870" y="928" width="228" height="90" rx="12" fill="#FAF5FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="886" y="952" class="card-title" fill="#581C87">Plane B 私密源码金库</text>
+  <text x="886" y="975" class="card-body">母组件源码 · 传递依赖闭包</text>
+  <text x="886" y="996" class="chip-sub" fill="#6D28D9">红线：仅 SYNTH 内网直读</text>
+
+  <!-- Repo 4: Artifacts, Reports & Audit Store (aligned under GATE + PREV + EXP) -->
+  <rect x="1112" y="928" width="756" height="90" rx="12" fill="#F0FDF4" stroke="#6EE7B7" stroke-width="1.4"/>
+  <text x="1128" y="951" class="card-title" fill="#065F46">产物、门禁报告与审计库</text>
+  <rect x="1128" y="964" width="228" height="42" rx="9" fill="#FFFFFF" stroke="#A7F3D0"/>
+  <text x="1242" y="989" text-anchor="middle" class="chip-title" fill="#047857">门禁校验与回退报告</text>
+
+  <rect x="1376" y="964" width="228" height="42" rx="9" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="1490" y="989" text-anchor="middle" class="chip-title" fill="#0F766E">隔离预览 HTML 与票据</text>
+
+  <rect x="1624" y="964" width="228" height="42" rx="9" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="1738" y="989" text-anchor="middle" class="chip-title" fill="#1D4ED8">导出脱敏记录与审计日志</text>
+
+  <!-- ================= ONLINE / OFFLINE BOUNDARY & UPWARD SUPPLY ARROWS (y=1034..1094) ================= -->
+  <line x1="92" y1="1064" x2="1892" y2="1064" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="8 6"/>
+
+  <!-- Two clean upward supply arrows from O1 -> Repo 2 & Repo 3 -->
+  <path d="M560 1094 L560 1036" class="flow-indigo"/>
+  <rect x="386" y="1052" width="160" height="24" rx="12" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <text x="466" y="1068" text-anchor="middle" class="badge-text" fill="#4338CA">写入脱敏契约索引</text>
+
+  <path d="M984 1094 L984 1036" class="flow-purple-dash"/>
+  <rect x="802" y="1052" width="168" height="24" rx="12" fill="#F5F3FF" stroke="#DDD6FE"/>
+  <text x="886" y="1068" text-anchor="middle" class="badge-text" fill="#6D28D9">受控写入源码闭包</text>
+
+  <!-- Right Boundary Notice Pill (completely clear of upward arrows) -->
+  <rect x="1112" y="1052" width="756" height="24" rx="12" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="1490" y="1068" text-anchor="middle" class="badge-text" fill="#92400E">在线运行面（Layer 1~4）与离线工具面物理隔离 · 严禁在线请求直连原始库或同步触发入库</text>
+
+  <!-- ================= OFFLINE BAND: INGEST, EVAL & DEV STUDIO (y=1094..1286) ================= -->
+  <rect x="92" y="1094" width="1800" height="192" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4" filter="url(#cardShadow)"/>
+  <text x="116" y="1122" class="sec-title">OFFLINE · 离线资产准入、评测与开发辅助面</text>
+  <text x="518" y="1122" class="sec-sub">独立离线任务与本地调试工具 · 不进入在线租户请求路径</text>
+
+  <!-- Raw Sources Card -->
+  <rect x="116" y="1138" width="232" height="130" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="128" y="1149" width="162" height="20" rx="10" fill="#F1F5F9"/>
+  <text x="209" y="1163" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">原始资产源（禁在线直连）</text>
+  <text x="128" y="1191" class="card-title">原始组件库与素材</text>
+  <text x="128" y="1214" class="card-body">• style-library（49 源）</text>
+  <text x="128" y="1235" class="card-body">• 团队私有组件与设计规范</text>
+  <text x="128" y="1256" class="chip-sub">清洗验证达标后方可上架</text>
+
+  <!-- Arrow Raw Sources -> O1 Ingest -->
+  <path d="M348 1203 L376 1203" class="flow-slate"/>
+
+  <!-- O1: Offline Ingestion Pipeline (aligned right under Repo 2 + Repo 3) -->
+  <rect x="378" y="1138" width="720" height="130" rx="13" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="392" y="1149" width="176" height="21" rx="10.5" fill="#EEF2FF"/>
+  <text x="480" y="1164" text-anchor="middle" class="badge-text" fill="#4338CA">INGEST · ERR_INGEST_*</text>
+  <text x="580" y="1165" class="card-title">离线资产准入管道（style-library → 云端库）</text>
+  <rect x="962" y="1149" width="122" height="21" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="1023" y="1163" text-anchor="middle" class="pkg-tag mono">packages/ingest</text>
+
+  <!-- 3 Inline Ingest Steps -->
+  <rect x="392" y="1184" width="212" height="70" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="404" y="1207" class="chip-title">① AST 依赖闭包提取</text>
+  <text x="404" y="1228" class="chip-sub">提取传递依赖，消除断链引用</text>
+  <text x="404" y="1245" class="chip-sub">防止同目录组件 ID 冲突</text>
+
+  <path d="M604 1219 L625 1219" class="flow-slate"/>
+
+  <rect x="628" y="1184" width="212" height="70" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="640" y="1207" class="chip-title">② 许可与兼容准入核查</text>
+  <text x="640" y="1228" class="chip-sub">核查开源协议与商用边界</text>
+  <text x="640" y="1245" class="chip-sub">标注 CSS / 动效 / 宿主栈兼容</text>
+
+  <path d="M840 1219 L861 1219" class="flow-slate"/>
+
+  <rect x="864" y="1184" width="220" height="70" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text x="876" y="1207" class="chip-title" fill="#5B21B6">③ 双平面分流落库</text>
+  <text x="876" y="1228" class="chip-sub">脱敏 L1 契约 → Plane A 索引</text>
+  <text x="876" y="1245" class="chip-sub">母源码闭包 → Plane B 金库</text>
+
+  <!-- O2: Offline Golden Eval (Later / YAGNI) -->
+  <rect x="1112" y="1138" width="380" height="130" rx="13" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <rect x="1126" y="1149" width="154" height="21" rx="10.5" fill="#F1F5F9"/>
+  <text x="1203" y="1164" text-anchor="middle" class="badge-text" fill="#475569">EVAL · ERR_EVAL_*</text>
+  <rect x="1290" y="1149" width="58" height="21" rx="10.5" fill="#FEF3C7" stroke="#FCD34D"/>
+  <text x="1319" y="1163" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">Later</text>
+  <rect x="1408" y="1149" width="70" height="21" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="1443" y="1163" text-anchor="middle" class="pkg-tag mono">evals/</text>
+  <text x="1126" y="1194" class="card-title" fill="#475569">离线黄金评测与反馈晋升</text>
+  <text x="1126" y="1218" class="card-body">• 发版前跑固定评测集（回归与防泄露）</text>
+  <text x="1126" y="1240" class="card-body">• 聚合反馈评分，驱动资产健康分更新</text>
+  <text x="1126" y="1259" class="chip-sub">一期先用 Vitest 契约与安全测试兜底</text>
+
+  <!-- Dev Tool: Studio -->
+  <rect x="1506" y="1138" width="362" height="130" rx="13" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3"/>
+  <rect x="1520" y="1149" width="136" height="21" rx="10.5" fill="#F1F5F9"/>
+  <text x="1588" y="1164" text-anchor="middle" class="badge-text" fill="#334155">DEV TOOL · 内网</text>
+  <rect x="1734" y="1149" width="120" height="21" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="1794" y="1163" text-anchor="middle" class="pkg-tag mono">packages/studio</text>
+  <text x="1520" y="1194" class="card-title">Studio 内部组件调试台</text>
+  <text x="1520" y="1218" class="card-body">• 研发本地浏览图库与交互预览自测</text>
+  <text x="1520" y="1240" class="card-body">• 预览 iframe 强制严格 sandbox + CSP</text>
+  <text x="1520" y="1259" class="chip-sub" fill="#B91C1C">红线：严禁作为公网多租户服务暴露</text>
+
+  <!-- ================= FOOTER: 5 PRINCIPLES CHECKLIST (y=1304..1344) ================= -->
+  <g font-size="11.8" font-weight="700" fill="#334155">
+    <rect x="92" y="1304" width="348" height="40" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="266" y="1328" text-anchor="middle">SRP：每模块 1 个职责与 1 个语义错误前缀</text>
+
+    <rect x="455" y="1304" width="348" height="40" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="629" y="1328" text-anchor="middle">KISS：删 3 条外围总线，主链路一眼看穿</text>
+
+    <rect x="818" y="1304" width="348" height="40" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="992" y="1328" text-anchor="middle">YAGNI：实线 MVP 与虚线 Later 清晰分离</text>
+
+    <rect x="1181" y="1304" width="348" height="40" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="1355" y="1328" text-anchor="middle">适度 DRY：契约归 schema，预览与导出分治</text>
+
+    <rect x="1544" y="1304" width="348" height="40" rx="20" fill="#0F172A"/>
+    <text x="1718" y="1328" text-anchor="middle" fill="#FFFFFF">严格四层：0 跨层跳线，在线与离线物理隔离</text>
+  </g>
+</svg>

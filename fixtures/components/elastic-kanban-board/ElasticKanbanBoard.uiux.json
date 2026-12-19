@@ -1,0 +1,23 @@
+{
+  "id": "elastic-kanban-board",
+  "displayName": "Elastic Kanban Board / 弹性拖拽看板",
+  "version": "1.0.0",
+  "tier": "template",
+  "category": "workspace-workflow",
+  "summary": "Vue 3 多列弹性拖拽任务看板，支持标签过滤、列插槽自定义与乐观内联新增卡片，适用于项目管理、设计评审与研发排期工作台。",
+  "useCases": [
+    "研发迭代与任务状态流转看板",
+    "内容生产/设计稿审批流水线"
+  ],
+  "antiPatterns": [
+    "不适合展示纯线性时间轴事件"
+  ],
+  "visualTags": ["kanban", "workspace-board", "tactile-cards"],
+  "interactionPrimitives": ["drag-and-drop", "instant-filter", "optimistic-inline-create"],
+  "provenance": {
+    "originType": "open-source-curated",
+    "sourceRepo": "curated-vue-workflows",
+    "license": "MIT"
+  },
+  "qualityScore": 90
+}

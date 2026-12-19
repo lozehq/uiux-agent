@@ -1,0 +1,24 @@
+name: Feature Request
+description: Propose a new capability, registry adapter, or Studio improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+      description: What workflow or limitation does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: checkboxes
+    id: license
+    attributes:
+      label: Compliance check (if proposing a new component registry)
+      options:
+        - label: Verified upstream license is OSI-compatible (e.g., MIT / Apache-2.0) or clearly documented in THIRD_PARTY_NOTICES.md

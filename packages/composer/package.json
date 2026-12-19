@@ -1,0 +1,39 @@
+{
+  "name": "@uiux-agent/composer",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/lozehq/uiux-agent.git", "directory": "packages/composer" },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.12.0",
+    "@phosphor-icons/react": "2.1.10",
+    "@tailwindcss/browser": "4.3.5",
+    "@uiux-agent/core": "workspace:*",
+    "@uiux-agent/schema": "workspace:*",
+    "clsx": "^2.1.1",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^0.511.0",
+    "motion": "^12.12.1",
+    "postcss": "^8.5.33",
+    "postcss-selector-parser": "^7.2.1",
+    "radix-ui": "1.8.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.3.0",
+    "typescript": "^5.9.3",
+    "vue": "^3.5.46",
+    "zod": "^4.0.0"
+  }
+}
