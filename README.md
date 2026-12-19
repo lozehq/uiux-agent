@@ -71,7 +71,7 @@
 git clone https://github.com/lozehq/uiux-agent.git
 cd uiux-agent
 pnpm install
-pnpm typecheck && pnpm build
+pnpm build && pnpm typecheck
 ```
 
 ### 2. 启动 UIUX-Agent 云端 API（离线演示模式，无需 API Key）

@@ -71,7 +71,7 @@ This MIT-licensed monorepo ships two complementary systems:
 git clone https://github.com/lozehq/uiux-agent.git
 cd uiux-agent
 pnpm install
-pnpm typecheck && pnpm build
+pnpm build && pnpm typecheck
 ```
 
 ### 2. Run UIUX-Agent Cloud API (Offline Deterministic Demo)

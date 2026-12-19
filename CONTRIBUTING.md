@@ -14,8 +14,8 @@ Thank you for your interest in contributing! This repository contains both:
 
 ```bash
 pnpm install
-pnpm typecheck
 pnpm build
+pnpm typecheck
 pnpm test
 ```
 
