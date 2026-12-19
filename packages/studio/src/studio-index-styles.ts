@@ -222,6 +222,111 @@ body {
 }
 #search-input::-webkit-search-cancel-button { display: none; }
 
+/* Subtle dismissible Open-Source announcement strip */
+html[data-oss-banner-hidden="1"] #oculi-oss-banner { display: none; }
+.oss-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px 8px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--studio-border-strong);
+  background: var(--studio-raised);
+  color: var(--studio-secondary);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+.oss-notice-copy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+}
+.oss-notice-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, #22c55e 32%, var(--studio-border));
+  background: color-mix(in srgb, #22c55e 12%, transparent);
+  color: #15803d;
+  font: 600 10.5px/1.3 var(--index-mono);
+  white-space: nowrap;
+}
+:root[data-studio-appearance="dark"] .oss-notice-badge {
+  color: #4ade80;
+}
+.oss-notice-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #22c55e;
+  flex: none;
+}
+.oss-notice-text {
+  min-width: 0;
+  color: var(--studio-secondary);
+}
+.oss-notice-text strong {
+  color: var(--studio-text);
+  font-weight: 640;
+}
+.oss-notice-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+.oss-notice-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 11px;
+  border-radius: 999px;
+  background: var(--studio-primary);
+  color: var(--studio-on-primary);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 150ms ease, transform 140ms ease;
+}
+.oss-notice-link:hover {
+  background: var(--studio-primary-hover);
+  transform: translateY(-1px);
+}
+.oss-notice-close {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: var(--studio-muted);
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease;
+}
+.oss-notice-close:hover {
+  background: var(--studio-hover);
+  color: var(--studio-text);
+}
+.studio-gh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+}
+@media (max-width: 760px) {
+  .oss-notice { padding: 8px 10px; gap: 8px; flex-wrap: wrap; }
+  .oss-notice-detail { display: none; }
+  .oss-notice-actions { margin-left: auto; }
+}
+
 /* OCULI Exhibition Overview Banner (harmonized porcelain/obsidian plinth) */
 .gallery-overview {
   grid-template-columns: minmax(0, 1fr) clamp(280px, 30%, 380px);

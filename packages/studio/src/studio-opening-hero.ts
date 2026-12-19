@@ -726,10 +726,24 @@ ${colosseumDioramaStyles}
   .wh-hint { bottom: 16px; font-size: 12px; padding: 7px 14px; }
   .wh-book { padding: 12px 24px; font-size: 14px; }
 }
+.wh-pill-oss {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+}
+.wh-pill-oss-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #22c55e;
+  box-shadow: 0 0 0 3px rgb(34 197 94 / 20%);
+  flex: none;
+}
 @media (max-width: 640px) {
   .wh-nav-pills { flex-wrap: nowrap; gap: 5px; }
   .wh-pill { height: 28px; padding: 0 9px; font-size: 11.5px; }
-  .wh-pill-skip, .wh-topnav .wh-pill.is-cta { display: none; }
+  .wh-pill-skip, .wh-topnav .wh-pill.is-cta, .wh-pill-oss .wh-pill-oss-label { display: none; }
 }
 `;
 
@@ -757,6 +771,11 @@ export function renderOpeningHeroHtml(options: OpeningHeroOptions): string {
           <span>oculi.studio</span>
         </button>
         <div class="wh-nav-pills">
+          <a href="https://github.com/lozehq/uiux-agent" target="_blank" rel="noopener noreferrer" class="wh-pill wh-pill-oss" aria-label="已正式开源 · 访问 GitHub 仓库" title="已正式开源 · github.com/lozehq/uiux-agent">
+            <span class="wh-pill-oss-dot" aria-hidden="true"></span>
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+            <span class="wh-pill-oss-label">已开源</span>
+          </a>
           <button type="button" onclick="openWorkbenchAtlas()" class="wh-pill">全部分类</button>
           <button id="wh-hero-appearance" type="button" onclick="setStudioAppearance(document.documentElement.dataset.studioAppearance === 'dark' ? 'porcelain' : 'dark')" class="wh-pill">深色展厅</button>
           <button type="button" onclick="setOpeningHeroSkipped(true)" class="wh-pill wh-pill-skip">跳过开屏</button>

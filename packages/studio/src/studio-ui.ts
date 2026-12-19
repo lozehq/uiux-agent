@@ -33,6 +33,9 @@ export function renderStudioHtml(options: {
       if (localStorage.getItem(studioSkipHeroKey) === "1") {
         document.documentElement.dataset.heroSkipped = "1";
       }
+      if (localStorage.getItem("oculi.studio.hideOssBanner") === "1") {
+        document.documentElement.dataset.ossBannerHidden = "1";
+      }
     } catch {}
   </script>
   ${tailwindTag}
@@ -586,6 +589,10 @@ export function renderStudioHtml(options: {
         </div>
       </div>
       <div class="studio-header-actions">
+        <a id="hdr-github-link" href="https://github.com/lozehq/uiux-agent" target="_blank" rel="noopener noreferrer" aria-label="GitHub 开源仓库" title="已正式开源 · github.com/lozehq/uiux-agent" class="studio-btn is-quiet is-compact studio-gh-btn">
+          <svg aria-hidden="true" class="w-3.5 h-3.5" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          <span class="hidden sm:inline">GitHub</span>
+        </a>
         <button id="btn-replay-hero" type="button" onclick="replayOpeningHero()" aria-label="重播开屏穹顶" title="重播开屏穹顶" class="studio-btn is-quiet is-compact studio-replay-btn">重播开屏</button>
         <button type="button" onclick="openCommandPalette()" aria-label="打开命令面板" aria-keyshortcuts="Control+K Meta+K" title="打开命令面板" class="studio-btn" id="btn-open-command">
           <svg aria-hidden="true" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="M21 21l-4.8-4.8"/></svg>
@@ -649,6 +656,26 @@ export function renderStudioHtml(options: {
 
     <!-- Full-Width Gallery Stage -->
     <main class="index-workspace flex-1 min-w-0 space-y-5">
+      <div id="oculi-oss-banner" class="oss-notice" role="region" aria-label="开源公告">
+        <div class="oss-notice-copy">
+          <span class="oss-notice-badge">
+            <span class="oss-notice-dot" aria-hidden="true"></span>
+            MIT 开源
+          </span>
+          <span class="oss-notice-text">
+            <strong>OCULI / UIUX-Agent 已正式开源</strong><span class="oss-notice-detail"> — 完整源码、MCP 服务与 77 库宽松许可离线包现已公开</span>
+          </span>
+        </div>
+        <div class="oss-notice-actions">
+          <a href="https://github.com/lozehq/uiux-agent" target="_blank" rel="noopener noreferrer" class="oss-notice-link">
+            前往 GitHub <span aria-hidden="true">→</span>
+          </a>
+          <button type="button" onclick="dismissOssBanner()" aria-label="关闭开源提醒" title="不再提醒" class="oss-notice-close">
+            <svg aria-hidden="true" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
       <section id="studio-hero-banner" class="gallery-overview" aria-labelledby="studio-gallery-overview-title">
         <div class="index-intro">
           <div class="index-kicker"><i aria-hidden="true"></i> OCULI ARCHIVE <span>/ CURATED INDEX</span></div>
@@ -1131,6 +1158,11 @@ export function renderStudioHtml(options: {
       try { localStorage.setItem(studioSkipHeroKey, on ? "1" : "0"); } catch {}
       window.dispatchEvent(new CustomEvent("oculi-hero-visibility-changed"));
       if (on) window.scrollTo(0, 0);
+    }
+
+    function dismissOssBanner() {
+      document.documentElement.dataset.ossBannerHidden = "1";
+      try { localStorage.setItem("oculi.studio.hideOssBanner", "1"); } catch {}
     }
 
     function replayOpeningHero() {

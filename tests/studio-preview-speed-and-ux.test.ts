@@ -130,6 +130,13 @@ describe("Preview speed optimization: Lucide tree-shaking & immutable Tailwind v
     // Sticky command rail
     expect(html).toContain("position: sticky");
 
+    // Official open-source notice & GitHub link
+    expect(html).toContain("oculi-oss-banner");
+    expect(html).toContain("已正式开源");
+    expect(html).toContain('href="https://github.com/lozehq/uiux-agent"');
+    expect(html).toContain('rel="noopener noreferrer"');
+    expect(html).toContain("dismissOssBanner");
+
     // Security redlines remain unbroken
     expect(html).not.toContain("allow-same-origin");
     expect(html).not.toContain("allow-forms");
