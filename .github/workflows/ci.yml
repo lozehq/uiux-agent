@@ -49,8 +49,15 @@ jobs:
         run: |
           mapfile -t files < <(node --input-type=module -e '
             import { readdirSync, readFileSync } from "node:fs";
+            // These three suites call createStudioApp() with the default gitignored ./style-library snapshot.
+            const needsDefaultCatalog = new Set([
+              "studio-analytics.test.ts",
+              "studio-inline-props-preview.test.ts",
+              "studio-mcp.test.ts",
+            ]);
             const tests = readdirSync("tests")
               .filter((f) => f.endsWith(".test.ts"))
+              .filter((f) => !needsDefaultCatalog.has(f))
               .filter((f) => !readFileSync(`tests/${f}`, "utf8").includes("style-library"))
               .sort()
               .map((f) => `tests/${f}`);
